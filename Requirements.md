@@ -1,0 +1,16 @@
+# Voraussetzung
+- Docker Toolbox (für Windows < Windows 10 Professional Anleitungen auf [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) folgen)
+ oder Docker installiert
+  - Optional kann es sein, dass noch docker-compose installiert werden muss, in der Toolbock ist es allerdings vorhanden
+- Node.js und npm installiert: [Link](https://nodejs.org/en/download/)
+- Java-JDK installieren und den Pfad in der Umgebungsvariable JAVA_HOME hinterlegen
+  - Kontrolle, ob das Einrichten erfolgreich war (Beispielhaft):
+  ````
+    $ echo $JAVA_HOME
+    C:\Program Files\Java\jdk1.8.0_151
+  ````
+  - Nach dem Einrichten der Umgebungsvariable ist es notwendig die bereits geöffneten CMDs zu schließen und danach erneut zu öffnen
+- Gradle installiert [Link](https://gradle.org/install/)
+  - Den Pfad zu Gradle ebenfalls in der PATH Umgebungsvariable hinterlegen
+- Git installieren [Link](https://git-scm.com/downloads)
+  - Dieses Repository auf dem lokalen Rechner clonen
