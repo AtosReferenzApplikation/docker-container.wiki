@@ -29,7 +29,7 @@ gespeichert
   - Neu starten: ``docker-compose up``
 - Wenn Änderungen in der Datenbank gemacht werden sollen (z.B. neuer Keyspace oder neue
 Tabelle), geht das auch über die Docker-Kommandozeile:
-  - ``docker exec –ti cassandraseed-node cqlsh``
+  - ``docker exec -ti cassandra-seed-node cqlsh``
   - cql-Kommandos können durchgeführt werden
 
 ## Compose-Dateien:
