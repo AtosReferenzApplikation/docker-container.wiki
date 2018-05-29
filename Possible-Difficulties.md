@@ -3,3 +3,6 @@ Das Atos-Netzwerk blockt beim ersten ausführen den Download des boot2docker fil
 
 ## gradle-build
 Wenn gradle build failed, muss entweder die PATH Systemvariable auf eine installierte Version von Java JDK upgedatet werden, oder eine neue Variable namens JAVA_HOME angelegt werden, wo ebenfalls der Pfad eines installierten Java JDK Ordners hinterlegt werden muss.
+
+## pull command eines Images ist stuck
+Wenn man einen neuen Container aufsetzen möchte und sich dafür ein image aus dem Docker-Hub ziehen möchte, kann es passieren, dass ein bis 2 Downloadprozesse stehen bleiben und einfach nicht weiterlaufen. Das läasst sich leider nur durch wiederholtes neustarten des DockerDeamons bzw des Docker Quickstart Terminals beheben. Irgendwann klappt es dann. Es ist nicht die eleganteste aber leider die einzige Lösung.  
