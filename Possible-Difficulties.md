@@ -8,4 +8,4 @@ Wenn gradle build failed, muss entweder die PATH Systemvariable auf eine install
 Wenn man einen neuen Container aufsetzen möchte und sich dafür ein image aus dem Docker-Hub ziehen möchte, kann es passieren, dass ein bis 2 Downloadprozesse stehen bleiben und einfach nicht weiterlaufen. Das läasst sich leider nur durch wiederholtes neustarten des DockerDeamons bzw des Docker Quickstart Terminals beheben. Irgendwann klappt es dann. Es ist nicht die eleganteste aber leider die einzige Lösung.  
 
 ## Kafka-Container exited mit Code 1
-Beim starten der docker-compose.yml kann es passieren, dass der Kafka-Container nicht hochfährt. In der Regel liegt es daran, dass die VM nicht genügend RAM zur Verfügung hat, um die JRE laufen zu lassen. Es muss also der VM mehr RAM zugeteilt werden, dann läuft der Kafka-Container.
+Beim Starten der docker-compose.yml kann es passieren, dass der Kafka-Container nicht hochfährt. In der Regel liegt es daran, dass die VM nicht genügend RAM zur Verfügung hat, um die JRE laufen zu lassen. Es muss also der VM mehr RAM in den Settings der entsprechenden VirtualBox Instanz zugeteilt werden, dann läuft der Kafka-Container.
