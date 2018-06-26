@@ -9,4 +9,6 @@
     - Wechseln ins root-Verzeichnis des Projektes
     - ``docker-compose build``
     - ``docker-compose up``
+  - Aufrufen des Kafka-Managers auf Port 9000
+    - Add Cluster mit Zookeeperhost ``zookeeper:2181``
   - Aufrufen der Angular Applikation im Browser unter localhost oder der IP-Adresse der Docker-Machine
