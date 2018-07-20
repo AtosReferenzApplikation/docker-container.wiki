@@ -3,7 +3,7 @@ Das Atos-Netzwerk blockt beim ersten ausführen den Download des boot2docker fil
 
 ## Installationsprobleme
 
-Wie oben beschrieben kann es bei der Installation zu Fehlern mit dem Proxyserver kommen.Es kann sein, dass Docker die ISO Datei nicht downloaden kann, dafür gibt es einen Workaround:
+Wie oben beschrieben kann es bei der Installation von Docker zu Fehlern mit dem Proxyserver kommen.Es kann sein, dass Docker die ISO Datei nicht downloaden kann, dafür gibt es einen Workaround:
 
 Die ISO Datei ist nämlich im Installationspfad von Docker vorhanden. Diese muss dann in dsa Verzeichnis
 C:\Users\<UserName>\AppData\.docker\machine\cache 
