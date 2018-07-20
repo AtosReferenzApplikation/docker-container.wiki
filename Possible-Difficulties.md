@@ -1,6 +1,14 @@
 ## Atos-Netzwerk
 Das Atos-Netzwerk blockt beim ersten ausführen den Download des boot2docker files. Wenn möglich sollte beim ersten Aufsetzen der Umgebung auf der eigenen Maschiene ein anderes Netzwerk ohne Restriktionen gewählt werden, da das Netzwerk auch noch weitere Funktionen wie das Docker-Hub, git und npm blockt. Das heißt also, dass bei jeder Aktualisierung des Codes eine unrestrektierte Verbindung benötigt wird.
 
+## Installationsprobleme
+
+Wie oben beschrieben kann es bei der Installation zu Fehlern mit dem Proxyserver kommen.Es kann sein, dass Docker die ISO Datei nicht downloaden kann, dafür gibt es einen Workaround:
+
+Die ISO Datei ist nämlich im Installationspfad von Docker vorhanden. Diese muss dann in dsa Verzeichnis
+C:\Users\<UserName>\AppData\.docker\machine\cache 
+abgelegt werden. Dies ist das Verzeichnis, in dem Docker nachsieht, wenn es keine Daten online beziehen kann. Die Installation sollte danach normal weiter gehen.
+
 ## gradle-build
 Wenn gradle build failed, muss entweder die PATH Systemvariable auf eine installierte Version von Java JDK upgedatet werden, oder eine neue Variable namens JAVA_HOME angelegt werden, wo ebenfalls der Pfad eines installierten Java JDK Ordners hinterlegt werden muss.
 
