@@ -37,3 +37,15 @@ Tabelle), geht das auch über die Docker-Kommandozeile:
 - Neu starten: ``docker-compose up``
 - Neu bauen ist nicht notwendig, da an den Grundbausteinen und Definition der Images nichts
 verändert wurde
+
+## CI-Pipeline
+Um an der CI-Pipeline etwas zu ändern muss lediglich die .travis.yml angepasst werden. 
+Dazu muss man die wichtigsten tags kennen. Die einzigen immer notwendigen sind dabei ``install ``und ``script``
+weitere wichtige steps können der [Travis Dokumentation](https://docs.travis-ci.com/user/customizing-the-build/) Entnommen werden.
+Um nun Tests hinzuzufügen bzw zu ändern müssen folgende Schritte eingehalten werden:
+- Bei Bedarf Programmiersprache im ``language`` step hinzufügen. Eine Anleitung kann [hier](https://docs.travis-ci.com/user/language-specific/) gefunden werden
+- Wenn das Programm Dependencies benötigt werden diese im ``before_install`` step hinzugefügt (Bei Containern ist 
+        dies nicht nötig)
+- Im ``install`` Step muss das Programm/Container gestartet und gebuildet bzw. kompiliert werden
+- Im ``script`` Step muss der auszuführende Test eingefügt werden
+- Bei Bedarf können noch weitere steps wie ``after_scrript``, ``deploy``, oder ähnliche hinzugefügt werden.
