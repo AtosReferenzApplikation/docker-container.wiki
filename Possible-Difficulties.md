@@ -17,3 +17,9 @@ Wenn man einen neuen Container aufsetzen möchte und sich dafür ein image aus d
 
 ## Kafka-Container exited mit Code 1
 Beim Starten der docker-compose.yml kann es passieren, dass der Kafka-Container nicht hochfährt. In der Regel liegt es daran, dass die VM nicht genügend RAM zur Verfügung hat, um die JRE laufen zu lassen. Es muss also der VM mehr RAM in den Settings der entsprechenden VirtualBox Instanz zugeteilt werden, dann läuft der Kafka-Container.
+
+## Travis checks have failed
+Wenn man die .travis.yaml Datei ändert und im Anschluss in der pull Request die Checks fehlschlagen kann dies mehrere Ursachen haben. Deshalb empfiehlt es sich zuerst anzuschauen was schiefgelaufen ist beid en checks, indem man in GitHub auf pull request klickt, und dann neben den Check der failt auf details. Sollte sich dann noch nicht in dem neuen Menü darauf schließen lassen warum es failt klickt man auf ``resolve``. Man gelangt dann auf die Travis-ci Webpage und kann sich ausführlich den Logeintrag ansehen.
+
+## Parsen der .travis.yaml
+Es passiert oft, dass bei Änderungen an der Datei .travis.yaml Fehler passieren. Man erkennt dies daran, dass in gitHub bei der Pull request im Abschnitt checks, direkt über dem merge Button, nicht das Travis Symbol vor den einzelnen checks auftaucht, sondern die ganze Zeit ein gelber Punkt davor steht. Um dies vorzubeugen muss man akribisch auf die Syntax achten. Es empfiehlt sich daher einen yaml Editor wie [diesen](https://editor.swagger.io/) zu verwenden um solche Fehler vorzubeugen.
