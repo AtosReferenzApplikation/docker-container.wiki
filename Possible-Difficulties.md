@@ -1,6 +1,10 @@
 ## Atos-Netzwerk
 Das Atos-Netzwerk blockt beim ersten ausführen den Download des boot2docker files. Wenn möglich sollte beim ersten Aufsetzen der Umgebung auf der eigenen Maschiene ein anderes Netzwerk ohne Restriktionen gewählt werden, da das Netzwerk auch noch weitere Funktionen wie das Docker-Hub, git und npm blockt. Das heißt also, dass bei jeder Aktualisierung des Codes eine unrestrektierte Verbindung benötigt wird.
 
+## Probleme beim Arbeiten mit GitHub
+Wenn man sich ein Repository klonen will, oder generell Arbeiten verrichten will bei denen eine git bash gebraucht wird, 
+kann es passieren, dass der benutzte Befehl einen Timeout zieht. Das liegt wie oben beschrieben am Atos Netz. Das heißt, man sollte auch beim generellen Arbeiten mit GitHub darauf achten möglichst eine unrestrektierte Verbindung zu benutzen.
+
 ## Installationsprobleme
 
 Wie oben beschrieben kann es bei der Installation von Docker zu Fehlern mit dem Proxyserver kommen.Es kann sein, dass Docker die ISO Datei nicht downloaden kann, dafür gibt es einen Workaround:
