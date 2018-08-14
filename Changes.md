@@ -39,13 +39,14 @@ Tabelle), geht das auch über die Docker-Kommandozeile:
 verändert wurde
 
 ## CI-Pipeline
-Um an der CI-Pipeline etwas zu ändern muss lediglich die ``.travis.yml``oder eines der Skripte im scripts Ordner angepasst bzw. hinzugefügt werden. Generel bietet es sich an die eigentliche Tasks zum testen, oder zum Builden der Applikaiton in skripts auszulagern und diese dann in der Travis.yaml aufzurufen. Diesfördert die Lesbarkeit und Verständlichkeit des Codes.
-Man sollte die wichtigsten tags für die .travis.yaml kennen. Die einzigen immer notwendigen sind dabei ``install ``und ``script``
+Um an der CI-Pipeline etwas zu ändern muss lediglich die ``.travis.yml``oder eines der Skripte im scripts Ordner angepasst bzw. hinzugefügt werden. Generell bietet es sich an die eigentlichen Tasks zum testen, oder zum Builden der Applikation in Skripts auszulagern und diese dann in der ``.travis.yaml`` aufzurufen. Dies fördert die Lesbarkeit und Verständlichkeit des Codes.
+Man sollte die wichtigsten tags für die ``.travis.yaml`` kennen. Die einzigen immer notwendigen sind dabei ``install ``und ``script``
 weitere wichtige steps können der [Travis Dokumentation](https://docs.travis-ci.com/user/customizing-the-build/) Entnommen werden.
 Um nun Tests hinzuzufügen bzw zu ändern müssen folgende Schritte eingehalten werden:
 - Bei Bedarf Programmiersprache im ``language`` step hinzufügen. Eine Anleitung kann [hier](https://docs.travis-ci.com/user/language-specific/) gefunden werden
 - Wenn das Programm Dependencies benötigt werden diese im ``before_install`` step hinzugefügt (Bei Containern ist 
-        dies nicht nötig)
-- Im ``install`` Step muss das Programm/Container gestartet und gebuildet bzw. kompiliert werden
-- Im ``script`` Step muss der auszuführende Test eingefügt werden
-- Bei Bedarf können noch weitere steps wie ``after_scrript``, ``deploy``, oder ähnliche hinzugefügt werden.
+        dies nicht nötig) oder eben in den jeweiligen Skripts für Angular und Spring
+- Im ``install`` Step muss das Programm/Container gestartet und gebuildet bzw. kompiliert werden, dies wird ebenfalls von den Skripts übernommen.
+- Im ``script`` Step muss der auszuführende Test eingefügt werden, bzw in den Testskripts im scripts Ordner.
+- Bei Bedarf können noch weitere steps wie ``after_scrript``, ``deploy``, oder ähnliche hinzugefügt werden, und ebenfalls
+wie die anderen steps in Skripten ausgelagert werden.
