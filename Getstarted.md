@@ -12,3 +12,7 @@
   - Aufrufen des Kafka-Managers auf Port 9000
     - Add Cluster mit Zookeeperhost ``zookeeper:2181``
   - Aufrufen der Angular Applikation im Browser unter localhost oder der IP-Adresse der Docker-Machine
+
+# Weitere Schritte
+ - Sichten der Dokumentation im GitHub Wiki
+ - Einarbeitung durch die aufgeführten [[Tutorials | Basic-Tutorials]]
