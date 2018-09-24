@@ -1,8 +1,17 @@
 # Grundlagen Tutorials
 Für mache der Grundlagen stehen sehr hilfreiche Tutorials zur Verfügung,
 welche die grundlegenden Elemente der Technolgie/des Frameworks erläutern.
-Hier ist eine Auflistung der Hhilfreichen Tutorials:
+Hier ist eine Auflistung der hilfreichen Tutorials.
+
+## Allgemeine Basics
 - [Docker](https://docs.docker.com/get-started/)
 - [Git Basics](https://try.github.io/)
 - [Git Branching](https://learngitbranching.js.org/)
+
+## Frontend und Angular
+- [Interaktives JavaScript](https://www.learn-js.org/)
+- [Typescript Quick Guide](https://www.tutorialspoint.com/typescript/typescript_quick_guide.htm)
 - [Angular Tour of Heroes](https://angular.io/tutorial)
+- [Video: Schnelle übersicht über Angular](https://www.youtube.com/watch?v=WAPQF_GA7Qg&t=63s)
+- [Video: Typescript allgemein + Angular Kontext](https://www.youtube.com/watch?v=4xScMnaasG0)
+- [Video: Docker für Angular Entwickler](https://www.youtube.com/watch?v=socWfhPJptE&t=17s)

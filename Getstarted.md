@@ -1,3 +1,8 @@
+# Erste Schritte zum Einarbeiten
+ - Sichten der Dokumentation im GitHub Wiki
+ - Einarbeitung durch die aufgeführten [[Tutorials | Basic-Tutorials]]
+ - Einrichten einer [[IDE | IDEs]]
+  
 # Erste Schritte zum Starten
   - Alle [[Voraussetzungen | Requirements]] sind erfüllt
   - Alle Sourcen wurden erfolgreich kompiliert (siehe [[Vorgehen bei Änderungen | Changes]])
@@ -12,7 +17,3 @@
   - Aufrufen des Kafka-Managers auf Port 9000
     - Add Cluster mit Zookeeperhost ``zookeeper:2181``
   - Aufrufen der Angular Applikation im Browser unter localhost oder der IP-Adresse der Docker-Machine
-
-# Weitere Schritte
- - Sichten der Dokumentation im GitHub Wiki
- - Einarbeitung durch die aufgeführten [[Tutorials | Basic-Tutorials]]
