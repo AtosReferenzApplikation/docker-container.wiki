@@ -15,4 +15,4 @@ Hier ist eine Auflistung der hilfreichen Tutorials.
 - [Video: Schnelle übersicht über Angular](https://www.youtube.com/watch?v=WAPQF_GA7Qg&t=63s)
 - [Video: Typescript allgemein + Angular Kontext](https://www.youtube.com/watch?v=4xScMnaasG0)
 - [Video: Docker für Angular Entwickler](https://www.youtube.com/watch?v=socWfhPJptE&t=17s)
-- [Video: TypeScript- und Angulargrundlagen] (https://www.youtube.com/watch?v=k5E2AVpwsko)
+- [Video: TypeScript- und Angulargrundlagen](https://www.youtube.com/watch?v=k5E2AVpwsko)
