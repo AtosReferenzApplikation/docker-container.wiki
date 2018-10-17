@@ -1,17 +1,19 @@
 ## Atos-Netzwerk
 Das Atos-Netzwerk blockt beim ersten ausführen den Download des boot2docker files. Wenn möglich sollte beim ersten Aufsetzen der Umgebung auf der eigenen Maschiene ein anderes Netzwerk ohne Restriktionen gewählt werden, da das Netzwerk auch noch weitere Funktionen wie das Docker-Hub, git und npm blockt. Das heißt also, dass bei jeder Aktualisierung des Codes eine unrestrektierte Verbindung benötigt wird.
+Problemlösung siehe unten unter "Problemlösung Atosnetz"
 
 ## Probleme beim Arbeiten mit GitHub
 Wenn man sich ein Repository klonen will, oder generell Arbeiten verrichten will bei denen eine git bash gebraucht wird, 
 kann es passieren, dass der benutzte Befehl einen Timeout zieht. Das liegt wie oben beschrieben am Atos Netz. Das heißt, man sollte auch beim generellen Arbeiten mit GitHub darauf achten möglichst eine unrestrektierte Verbindung zu benutzen.
+Problemlösung siehe unten unter "Problemlösung Atosnetz"
 
 ## Installationsprobleme
 
 Wie oben beschrieben kann es bei der Installation von Docker zu Fehlern mit dem Proxyserver kommen.Es kann sein, dass Docker die ISO Datei nicht downloaden kann, dafür gibt es einen Workaround:
 
-Die ISO Datei ist nämlich im Installationspfad von Docker vorhanden. Diese muss dann in dsa Verzeichnis
+Die ISO Datei ist nämlich im Installationspfad von Docker vorhanden. Diese muss dann in das Verzeichnis
 C:\Users\<UserName>\AppData\.docker\machine\cache 
-abgelegt werden. Dies ist das Verzeichnis, in dem Docker nachsieht, wenn es keine Daten online beziehen kann. Die Installation sollte danach normal weiter gehen.
+abgelegt werden. Dies ist das Verzeichnis, in dem Docker nachsieht, wenn es keine Daten online beziehen kann. Die Installation sollte danach normal weiter gehen. Falls die Installation trotzdem nicht funktioniert den Download über ein unrestrektierte erneut starten (siehe unten, "Problemlösung Atosnetz") 
 
 ## gradle-build
 Wenn gradle build failed, muss entweder die PATH Systemvariable auf eine installierte Version von Java JDK upgedatet werden, oder eine neue Variable namens JAVA_HOME angelegt werden, wo ebenfalls der Pfad eines installierten Java JDK Ordners hinterlegt werden muss.
@@ -30,3 +32,6 @@ Es passiert oft, dass bei Änderungen an der Datei .travis.yaml Fehler passieren
 
 ## Starten der Container in travis
 Das Starten der Container stellt sich als etwas schwierig heraus. Auch nach mehreren Checks und Tests konnte dies leider nicht behoben werden. Das Problem ist, dass der Cassandra Container nicht richtig startet, und der Spring Container einen laufenden Cassandra Container benötigt um richtig zu funktionieren. Cassandra kann man zwar so starten lassen,dass es im Hintergrund läuft, und es stürzt auch nicht ab oder liefert einen expliziten Fehler, allerdings sind wohl Konfigurationen fehlerhaft, oder aber es könnte daran liegen, dass die Container mit der docker-toolbox erstellt wurden, aber Travis mit nativem Docker arbeitet und es daher zu Kompatibilitätsproblemen kommen kann.
+
+## Problemlösung Atosnetz
+Um eine unrestrektierte Verbindung herstellen zu können, ist es notwendig sich in das Guest-WLAN von Atos einzuwählen. Um dies zu ermöglichen wird ein WLAN-Voucher benötigt der im IT-Selfservice zubekommen ist. (Home -> Aufträge und Bestellungen -> Leistungen bestellen & verwalten -> Weitere Services -> Netzzugang -> Gast-Internet-Zugang) Weiterhin ist zu beachten, dass der Proxy in den Internetoption deaktiviert sein muss, um sich mit seinen Guest-WLAN Zugangsdaten einloggen zu können.
