@@ -9,7 +9,8 @@ Im folgenden sollen aber noch ein paar Beispiele genannt werden, welche besonder
 - Vielseitiger Einsatz durch Zahlreiche Addons
 
 ## Nützliche Extensions für VS Code
-- noch offen ...
+- [Angular Essentials](https://github.com/johnpapa/vscode-angular-essentials)
+(Kann in VS Code installiert werden)
 
 # IntelliJ IDEA
 [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
