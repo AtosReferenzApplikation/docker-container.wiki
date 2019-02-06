@@ -1,0 +1,20 @@
+# Installation
+Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0faDrzE) Tutorial folgen.
+
+**Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
+
+# Quickstart durcharbeiten
+[Quickstart](https://spark.apache.org/docs/latest/quick-start.html)
+
+**Tipp:** Wenn im Quickstart aufgefordert wird einen Dateipfad anzugeben, so muss dieser als _raw string_ (r"Datei\Pfad\Bla") angegeben werden.
+
+# Welche Analysen kann man mit Spark durchführen?
+- [Spark SQL](https://spark.apache.org/sql/)
+- [Spark Streaming](https://spark.apache.org/streaming/) zur Analyse von Streamingdaten.
+- Machine Learning [MLlib](https://spark.apache.org/mllib/)
+- [GraphX](https://spark.apache.org/graphx/)
+
+# Wie kommt Spark an Daten?
+- Spark SQL hat Zugriff auf die Datenquellen Hive, Avro, Parquet, ORC, JSON und JDBC.
+- Spark Streaming kann Daten von HDFS, Flume, Kafka, Twitter und ZeroMQ lesen. Es lassen sich auch eigene Datenquellen definieren.
+- MLlib hat Zugriff auf Daten in  HDFS, Apache Cassandra, Apache HBase und Apache Hive.
