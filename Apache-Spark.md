@@ -3,6 +3,13 @@ Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0
 
 **Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
 
+# Wichtige Komponenten Sparks
+Spark besteht aus vier Hauptlibraries:
+- Spark SQL and DataFrames
+- MLlib
+- GraphX
+- Spark Streaming
+
 # Quickstart durcharbeiten
 [Quickstart](https://spark.apache.org/docs/latest/quick-start.html)
 
