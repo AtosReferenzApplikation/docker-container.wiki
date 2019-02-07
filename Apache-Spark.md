@@ -29,6 +29,38 @@ Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0
 ### Downsides of Spark
 Spark was not designed as a multi-user environment
 
+# Alternativen zu Apache Spark
+**1. Apache Storm:**
+- open source framework for stream processing created by Twitter
+- contains open source parts like Zookeeper, Kafka, ZeroQM
+- used with any programming language
+- fault-tolerant, scalable, easy to operate
+
+**2. Apache Flink:**
+- open source platform for stream and batch processing at huge scale
+- fault tolerant operator based instead of micro-batch model (Spark)
+
+**3. SAS:**
+- big data solutions for managing data sets effectively
+- for distributed and in-memory data manipulation
+- data exploration, text analytics, classification or predictions, filtering, matrix factorization
+
+**4. TIBCO StreamBase:**
+- has LiveView data mart
+- creates in-memory warehouse
+
+**5. IBM InfoSphere:**
+- has Eclipse-based IDE
+- better performance than Storm
+- fraud detection ability, network management features
+- stream applications written in SPL
+
+**6. Apama:**
+- by Software AG
+- Applications authored in EPL
+- stteaming analysis for IoT devices, financial exchanges, fraud detection, social media, etc
+
+**7. Upsolver**
 
 # Wichtige Komponenten Sparks
 Spark besteht aus vier Hauptlibraries:
