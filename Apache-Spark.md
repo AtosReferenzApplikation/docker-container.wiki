@@ -30,6 +30,7 @@ Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0
 Spark was not designed as a multi-user environment
 
 # Alternativen zu Apache Spark
+[Quelle](https://www.quora.com/What-are-a-few-competitors-to-Apache-Spark)
 **1. Apache Storm:**
 - open source framework for stream processing created by Twitter
 - contains open source parts like Zookeeper, Kafka, ZeroQM
