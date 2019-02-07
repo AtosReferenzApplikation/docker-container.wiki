@@ -3,6 +3,33 @@ Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0
 
 **Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
 
+# Use cases
+[Quelle](https://www.qubole.com/blog/apache-spark-use-cases/)
+## 1. Streaming Data
+ - Streaming ETL (exctract, transform, load)
+ - Data enrichment
+ - Trigger event detection
+ - Complex session analysis
+## 2. Machine Learing
+ - Run repeated queries on data
+ - Process machine learning algorithms
+ - Clustering
+ - Classification
+ - Dimensionality reduction
+ - Predictive intelligence
+ - Customer segmentation
+ - Sentiment analysis
+## 3. Interactive analysis
+ - Structured Streaming gives the ability to use interactive queries against live data
+## 4. Fog Computing
+ - Key stack component (Spark Streaming)
+ - Interactive real-time query tool (Shark)
+ - Machine learning library (MLlib)
+ - Graph analysis engine (GraphX)
+### Downsides of Spark
+Spark was not designed as a multi-user environment
+
+
 # Wichtige Komponenten Sparks
 Spark besteht aus vier Hauptlibraries:
 - Spark SQL and DataFrames
