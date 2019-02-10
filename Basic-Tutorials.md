@@ -7,9 +7,11 @@ Hier ist eine Auflistung der hilfreichen Tutorials.
 - [Docker](https://docs.docker.com/get-started/)
 - [Git Basics](https://try.github.io/)
 - [Git Branching](https://learngitbranching.js.org/)
+- [Git in unter 10 Minuten ;-)](https://medium.freecodecamp.org/learn-the-basics-of-git-in-under-10-minutes-da548267cc91)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Frontend und Angular
+- [u.a. Interaktives HTML und CSS Tutorial](https://learn.freecodecamp.org/)
 - [Interaktives JavaScript](https://www.learn-js.org/)
 - [Typescript Quick Guide](https://www.tutorialspoint.com/typescript/typescript_quick_guide.htm)
 - [Angular Tour of Heroes](https://angular.io/tutorial)
