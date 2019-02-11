@@ -2,8 +2,9 @@
 - Docker Toolbox (für Windows < Windows 10 Professional Anleitungen auf [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) folgen)
  oder Docker installiert
   - Docker bzw. Virtualbox erfordert VT-x Funktionen, welche im BIOS aktiviert werden müssen. Zum aktivieren das BIOS 
-    aufrufen, danach "Security" -> "Virtualization" -> "Virtualization Technology"
+    aufrufen, danach "Security" -> "Virtualization" -> "Virtualization Technology"  
   - Optional kann es sein, dass noch docker-compose installiert werden muss, in der Toolbock ist es allerdings vorhanden
+- Oracle VM VirtualBox auf neuestem Stand updaten (Oracle VM Virtualbox öffnen und direkt updaten)
 - Node.js und npm installiert: [Link](https://nodejs.org/en/download/)
 - Java-JDK installieren und den Pfad in der Umgebungsvariable JAVA_HOME hinterlegen
   - Kontrolle, ob das Einrichten erfolgreich war (Beispielhaft):
