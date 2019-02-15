@@ -28,3 +28,12 @@ tok hat das Format eines neuen Dataframes mit den Spalten "Spaltenname" und "Woe
 `tok.show()` zeigt das DataFrame an
 
 ## Stop Words entfernen
+Die zu verwendenen Funktionen importieren:
+
+`from pyspark.ml.feature import StopWordsRemover`
+
+Der StopWordsRemover kann auf DataFrames mit einer Spalte aus einzelnen Wörtern angewendet werden:
+
+`remover=StopWordsRemover(inputCol="Name_der_Spalte_mit_den_einzelnen_Worten", outputCol="gewünschter_Name_der_Outputspalte")`
+
+`df2=remover.transform(Name_des_DataFrames`)
