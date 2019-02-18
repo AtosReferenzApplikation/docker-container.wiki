@@ -18,6 +18,8 @@ Um SparkNLP hinzuzufügen muss pyspark so gestarted werden:
 `from sparknlp.annotator import *`
 
 ## DocumentAssembler: Daten in SparkNLP einlesen
+_Der DocumentAssembler wandelt eine DataFrame-Spalte vom Typ string in eine SparkNLP-Spalte von Typ Document um. Es wird eine neue Spalte erstellt._
+
 `from sparknlp.annotator import *`
 
 `from sparknlp.common import *`
@@ -38,7 +40,10 @@ _**value** ist die Spalte, in der Ganze Sätze eingelesen werden_
 
 `data2=documentAssembler.transform(data)`
 
+_In der Dokumentation für den DocumentAssembler steht zwar, dass als Input sowohl strings als auch Arrays aus strings genutzt werden können, aber wenn man versucht einen bereits mit SparkML getokenizten Array einzulesen, bekommt man eine Fehlermeldung. Da SparkNLP sowieso nur mit ihrem eigenen Spaltentyp Token arbeitet, macht es mehr Sinn vorher keine Verarbeitung mit SparkML vorzunehmen._
+
 ## Tokenizer
+_Der Tokenizer wandelt eine Spalte vom Typ Document in eine Spalte vom Typ Token um. Eine SparkNLP-Token_Spalte ist nicht das selbe wie eine Spalte mit dem Output des SparkML Tokenizers. Es wird eine neue Spalte erstellt._
 
 `tokenizer = Tokenizer() \`
 
@@ -91,6 +96,8 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 `data6=stemmer.transform(data5)`
 
 ## Finisher zum auslesen der Daten aus SparkNLP:
+_Der Finisher wandelt eine Spalte vom Typ Token in eine SparkML-DataFrame-Spalte um. `.setOutputAsArray(True)` sorgt dafür, dass die einzelnen Wörter in einem Array gespeichert werden._
+
 `finisher = Finisher() \`
 
 `.setInputCols(["stem"]) \`
