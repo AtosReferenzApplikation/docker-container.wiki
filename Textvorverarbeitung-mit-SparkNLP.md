@@ -97,3 +97,10 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 `.setOutputAsArray(True)`
 	
 `data7=finisher.transform(data6)`
+
+## StopWordsRemover aus Spark:
+`from pyspark.ml.feature import StopWordsRemover`
+
+`remover = StopWordsRemover(inputCol="finished_stem", outputCol="filtered")`
+
+`data8=remover.transform(data7)`
