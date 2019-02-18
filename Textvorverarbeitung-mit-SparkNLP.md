@@ -1,4 +1,5 @@
 Diese Dokumentation bezieht sich auf die Vorverarbeitung eines Datensatzes mit SparkNLP 1.7.3 für Apache Spark 2.3.2 mit Python 3.6.7.
+
 SparkNLP 1.8.2 funktioniert nur für Spark 2.4.0.
 
 # Pyspark starten
@@ -98,6 +99,7 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 	
 `data7=finisher.transform(data6)`
 
+_`.setOutputAsArray(True)` ist für die weitere Nutzung der Daten wichtig._
 ## StopWordsRemover aus Spark:
 `from pyspark.ml.feature import StopWordsRemover`
 
