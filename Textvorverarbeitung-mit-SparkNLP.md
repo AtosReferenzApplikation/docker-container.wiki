@@ -2,6 +2,8 @@ Diese Dokumentation bezieht sich auf die Vorverarbeitung eines Datensatzes mit S
 
 SparkNLP 1.8.2 funktioniert nur für Spark 2.4.0.
 
+[Hier](https://nlp.johnsnowlabs.com/components.html) ist die Dokumentation von SparkNLP.
+
 # Pyspark starten
 Um SparkNLP hinzuzufügen muss pyspark so gestarted werden:
 
