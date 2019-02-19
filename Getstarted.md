@@ -5,7 +5,11 @@
   
 # Erste Schritte zum Starten
   - Alle [[Voraussetzungen | Requirements]] sind erfüllt
-  - Alle Sourcen wurden erfolgreich kompiliert (siehe [[Vorgehen bei Änderungen | Changes]])
+  - Initiales kompilieren und bauen aller Sourcen, damit dies im Anschluss in den Containern verwendet werden können
+    - Für Angular (im Angular-Ordner) einmal initial ``npm install`` ausführen, um alle Abhängigkeiten zu installieren
+    - Im Anschluss für Angular ``npm run build`` zum Bauen der Sourcen ausführen
+    - Für die Spring-Applikation im Spring-Ordner einmal ``gradle build`` ausführen
+    - Weiterführende Informationen siehe beim [[Vorgehen bei Änderungen | Changes]]
   - Cassandra-Container starten (muss erst vollständig laufen, bevor die anderen Container
   gestartet werden)
     - wechseln ins Verzeichnis cassandra
