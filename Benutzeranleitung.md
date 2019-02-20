@@ -1,21 +1,25 @@
-PROTRACTOR
-IMPORTANT: Don't try it in folder protractor, or it won't work.
+# PROTRACTOR
+**IMPORTANT: **
+* Don't try it in folder protractor, or it won't work.
+* Guest network
 
-Guest network
-open cmd:
-git clone --branch Protractor https://github.com/AtosReferenzApplikation/docker-container.git
-npm install 
-(npm audit fix)
-switch to folder "main folder"\cassandra
-docker-machine start (if you don't use Docker yet)
-docker-compose up
-Go to Oracle VM Virtualbox and raise RAM of default (min. 2 GB / default if you don't use specific)
+### Clone datas from GitHub
+1. open console:
+2. git clone --branch Protractor https://github.com/AtosReferenzApplikation/docker-container.git
+3. Go to main folder
+4. npm install (optional if you have troubles: npm audit fix)
 
-2. cmd
-Go to "main folder"
-docker-compose up (für kafka,nginx,spring...)
+### Connect to database
+1. switch to folder "main folder"\cassandra
+2. docker-machine start (if you don't use Docker yet)
+6. docker-compose up
+7. Go to Oracle VM Virtualbox and raise RAM of default (min. 2 GB / default if you don't use specific)
 
-3. cmd:
+open next console:
+1. Go to "main folder"
+2. docker-compose up (für kafka,nginx,spring...)
+
+open next console:
 Go to "main folder"\angular
 webdriver-manager start
 
