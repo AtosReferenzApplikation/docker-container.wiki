@@ -1,7 +1,7 @@
 # Documentation
 
 ## PROTRACTOR
-**IMPORTANT: **
+### Requirements
 * Install protractor ( https://www.protractortest.org/#/ )
 * Don't try it in folder protractor, or it won't work.
 * Guest network
