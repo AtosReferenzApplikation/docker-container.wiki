@@ -16,7 +16,7 @@
 1. switch to folder "main folder"\cassandra
 2. docker-machine start (if you don't use Docker yet)
 3. Go to Oracle VM Virtualbox 
-4. Close default and raise RAM of default (min. 2 GB / default if you don't use specific)
+4. Close default, raise RAM of default and start default (min. 2 GB / default if you don't use specific)
 5. docker-compose up (It will run without end)
 
 ### xxx (für kafka,nginx,spring...)
@@ -47,7 +47,7 @@
 
 
 
-DOCKER (It doesn't work yet and will be updated)
+## DOCKER **(It doesn't work yet and will be updated)**
 -> CODE YOUR APP 
 -> WRITE DOCKERFILE 
 -> CREATE IMAGES defined at DOCKERFILE 
