@@ -7,13 +7,11 @@
 * Guest network
 
 ### Clone datas from GitHub
-1. open console:
+1. Open console:
 2. git clone --branch Protractor https://github.com/AtosReferenzApplikation/docker-container.git
-3. Go to main folder
-4. npm install (optional if you have troubles: npm audit fix)
 
 ### Connect to database
-1. switch to folder "main folder"\cassandra
+1. Switch to folder assandra
 2. docker-machine start (if you don't use Docker yet)
 3. Go to Oracle VM Virtualbox 
 4. Close default, raise RAM of default and start default (min. 2 GB / default if you don't use specific)
@@ -21,17 +19,18 @@
 
 ### xxx (für kafka,nginx,spring...)
 1. Open new console:
-2. Command "docker-compose up" 
-3. Command "Gradle build"
+2. docker-compose up
+3. Gradle build
 
 ### Start Webdriver-Manager
 1. Go to folder "Angular"
-2. Command "webdriver-manager start" (It will run without end)
+2. webdriver-manager start (It will run without end)
 
 ### Perform test:
 1. Open new console
-2. Go to "main folder"\angular
-3. Command "ng e2e"
+2. npm install (optional if you have troubles: npm audit fix)
+3. Go to "main folder"\angular
+4. ng e2e
 
 
 ## TRAVIS CI:
