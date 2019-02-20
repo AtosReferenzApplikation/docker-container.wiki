@@ -10,14 +10,14 @@
 1. Open console:
 2. git clone --branch Protractor https://github.com/AtosReferenzApplikation/docker-container.git
 
-### Connect to database
-1. Switch to folder assandra
+### Aggregates the output of each container for Cassandra
+1. Switch to folder cassandra
 2. docker-machine start (if you don't use Docker yet)
 3. Go to Oracle VM Virtualbox 
 4. Close default, raise RAM of default and start default (min. 2 GB / default if you don't use specific)
 5. docker-compose up (It will run without end)
 
-### xxx (für kafka,nginx,spring...)
+### Aggregates the output of each container for Kafka, nginx, Spring etc.
 1. Open new console:
 2. docker-compose up
 3. Gradle build
@@ -28,8 +28,8 @@
 
 ### Perform test:
 1. Open new console
-2. npm install (optional if you have troubles: npm audit fix)
-3. Go to "main folder"\angular
+2. Go to "main folder"\angular
+3. npm install (optional if you have troubles: npm audit fix)
 4. ng e2e
 
 
