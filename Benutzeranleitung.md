@@ -12,8 +12,8 @@
 ### Connect to database
 1. switch to folder "main folder"\cassandra
 2. docker-machine start (if you don't use Docker yet)
-6. docker-compose up
-7. Go to Oracle VM Virtualbox and raise RAM of default (min. 2 GB / default if you don't use specific)
+3. docker-compose up
+4. Go to Oracle VM Virtualbox and raise RAM of default (min. 2 GB / default if you don't use specific)
 
 open next console:
 1. Go to "main folder"
