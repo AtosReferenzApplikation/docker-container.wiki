@@ -28,7 +28,7 @@
 
 ### Perform test:
 1. Open new console
-2. Go to "main folder"\angular
+2. Go to folder "Angular"
 3. npm install (optional if you have troubles: npm audit fix)
 4. ng e2e
 
