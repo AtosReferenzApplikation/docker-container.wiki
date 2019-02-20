@@ -1,5 +1,6 @@
 # PROTRACTOR
 **IMPORTANT: **
+* Install protractor ( https://www.protractortest.org/#/ )
 * Don't try it in folder protractor, or it won't work.
 * Guest network
 
@@ -16,14 +17,13 @@
 4. Go to Oracle VM Virtualbox 
 5. Close default and raise RAM of default (min. 2 GB / default if you don't use specific)
 
-### xxx
-open next console:
-1. Go to "main folder"
-2. docker-compose up (für kafka,nginx,spring...)
+### xxx (für kafka,nginx,spring...)
+1. Open new console:
+2. docker-compose up 
 
-### xxxt console:
-Go to "main folder"\angular
-webdriver-manager start
+### Perform test:
+1. Go to folder "Angular"
+2. webdriver-manager start
 
 4. cmd:
 Go to "main folder"\angular
