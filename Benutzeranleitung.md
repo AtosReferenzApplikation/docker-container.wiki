@@ -15,22 +15,23 @@
 ### Connect to database
 1. switch to folder "main folder"\cassandra
 2. docker-machine start (if you don't use Docker yet)
-3. docker-compose up
-4. Go to Oracle VM Virtualbox 
-5. Close default and raise RAM of default (min. 2 GB / default if you don't use specific)
+3. Go to Oracle VM Virtualbox 
+4. Close default and raise RAM of default (min. 2 GB / default if you don't use specific)
+5. docker-compose up (It will run without end)
 
 ### xxx (für kafka,nginx,spring...)
 1. Open new console:
-2. docker-compose up 
-3. Gradle build
+2. Command "docker-compose up" 
+3. Command "Gradle build"
 
 ### Start Webdriver-Manager
 1. Go to folder "Angular"
-2. webdriver-manager start
+2. Command "webdriver-manager start" (It will run without end)
 
 ### Perform test:
-1. Go to "main folder"\angular
-2. command "ng e2e"
+1. Open new console
+2. Go to "main folder"\angular
+3. Command "ng e2e"
 
 
 ## TRAVIS CI:
