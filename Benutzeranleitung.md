@@ -13,13 +13,15 @@
 1. switch to folder "main folder"\cassandra
 2. docker-machine start (if you don't use Docker yet)
 3. docker-compose up
-4. Go to Oracle VM Virtualbox and raise RAM of default (min. 2 GB / default if you don't use specific)
+4. Go to Oracle VM Virtualbox 
+5. Close default and raise RAM of default (min. 2 GB / default if you don't use specific)
 
+### xxx
 open next console:
 1. Go to "main folder"
 2. docker-compose up (für kafka,nginx,spring...)
 
-open next console:
+### xxxt console:
 Go to "main folder"\angular
 webdriver-manager start
 
