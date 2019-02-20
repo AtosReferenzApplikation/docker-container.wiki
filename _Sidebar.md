@@ -15,6 +15,7 @@
 ***
 ### Arbeiten mit der CI-Pipeline
 - [[Theorie und Tools der CI-Pipeline| CI Pipeline]]
+- [[Benutzeranleitung| Benutzeranleitung]]
 - [[Umgesetzte Funktionsweise der CI-Pipeline| CI Pipeline Funkitonsweise]]
 - [[Probleme bei der Umsetzung| CI Pipeline Container]]
 
