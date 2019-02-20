@@ -1,4 +1,6 @@
-# PROTRACTOR
+# Documentation
+
+## PROTRACTOR
 **IMPORTANT: **
 * Install protractor ( https://www.protractortest.org/#/ )
 * Don't try it in folder protractor, or it won't work.
@@ -20,31 +22,27 @@
 ### xxx (für kafka,nginx,spring...)
 1. Open new console:
 2. docker-compose up 
+3. Gradle build
 
-### Perform test:
+### Start Webdriver-Manager
 1. Go to folder "Angular"
 2. webdriver-manager start
 
-4. cmd:
-Go to "main folder"\angular
-command "ng e2e"
+### Perform test:
+1. Go to "main folder"\angular
+2. command "ng e2e"
 
 
-TRAVIS CI:
-Open new repository: https://github.com/new
-Go on local to main folder which file you want run on travis
-Run main folder with GIT BASH
-$ git clone --single-branch --branch BRANCH https://github.com/AtosReferenzApplikation/docker-container.git
-Go to cloned folder
-******optional******
-git remote -v
-git remote rm XXX (origin/destination)
-********************
-$ git remote add destination https://github.com/USERNAME/BRANCH.git
-$ git push -u destination BRANCH
-(https://github.com/AtosReferenzApplikation/docker-container.git)
-Go to Website https://travis-ci.com/OWNER/REPOSITORY NAME 
-(https://travis-ci.com/AtosReferenzApplikation/docker-container)
+## TRAVIS CI:
+1. Open new repository: https://github.com/new
+2. Go on local to main folder which file you want run on travis
+3. Run main folder with GIT BASH
+4. $ git clone --single-branch --branch BRANCH https://github.com/AtosReferenzApplikation/docker-container.git
+5. Go to cloned folder
+6. git remote -v (optional: Delete origin/destination: git remote rm XXX (origin/destination)
+7. $ git remote add destination https://github.com/USERNAME/BRANCH.git
+8. $ git push -u destination BRANCH (https://github.com/AtosReferenzApplikation/docker-container.git)
+9. Go to Website https://travis-ci.com/OWNER/REPOSITORY NAME (https://travis-ci.com/AtosReferenzApplikation/docker-container)
 
 
 
