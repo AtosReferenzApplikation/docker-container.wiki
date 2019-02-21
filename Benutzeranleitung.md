@@ -14,7 +14,7 @@
 1. Switch to folder cassandra
 2. docker-machine start (if you don't use Docker yet)
 3. Go to Oracle VM Virtualbox 
-4. Close default, raise RAM of default and start default (min. 2 GB / default if you don't use specific)
+4. Close default, raise RAM of default and start default without GUI (min. 2 GB / default if you don't use specific)
 5. docker-compose up (It will run without end)
 
 ### Aggregates the output of each container for Kafka, nginx, Spring etc.
