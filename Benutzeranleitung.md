@@ -27,8 +27,11 @@
 
 ### Perform test:
 1. Go to folder "Angular" (open new console)
-2. npm install (optional if you have troubles: npm audit fix)
-3. ng e2e
+2. npm install 
+3. npm install file-system
+4. npm install paraparse
+(npm audit fix, optional if you have troubles with installation)
+5. ng e2e
 
 
 ## TRAVIS CI:
