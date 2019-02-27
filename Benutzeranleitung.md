@@ -18,19 +18,17 @@
 5. docker-compose up (It will run without end)
 
 ### Aggregates the output of each container for Kafka, nginx, Spring etc.
-1. Open new console:
+1. Gradle build (open new console)
 2. docker-compose up
-3. Gradle build
 
 ### Start Webdriver-Manager
-1. Go to folder "Angular"
+1. Go to folder "Angular" (open new console)
 2. webdriver-manager start (It will run without end)
 
 ### Perform test:
-1. Open new console
-2. Go to folder "Angular"
-3. npm install (optional if you have troubles: npm audit fix)
-4. ng e2e
+1. Go to folder "Angular" (open new console)
+2. npm install (optional if you have troubles: npm audit fix)
+3. ng e2e
 
 
 ## TRAVIS CI:
