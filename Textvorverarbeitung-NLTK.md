@@ -17,23 +17,26 @@ Für einen Dataframe mit zwei Spalten und zwei Zeilen
 
 4. `dataframe = spark.read.text(r"C:\...")`
 (Zum Einfügen einer Datei, Pfad als _Raw String_ angeben!)
-Wichtig: Dabei wird ein DF mit einer Spalte erstellt, die den Namen _value_ hat
+Wichtig: Dabei wird ein DF mit einer Spalte erstellt, die den Namen _value_ hat, der Spaltenname kann also nicht festgelegt werden.
+Durch `df2 = dataframe.selectExpr("value as Spaltenname")` wird er von _value_ zu _Spaltenname_ geändert.
 
-### Tokenizen
-`tokenizer = Tokenizer(inputCol="Spaltenname", outputCol="Woerter")`
+### RegexTokenizer
+Der RegexTokenizer berücksichtigt im Gegensatz zum normalen Tokenizer auch Satzzeichen.
+`from pyspark.ml.feature import Tokenizer, RegexTokenizer`
 
-`tok = tokenizer.transform(dataframe)`
+`regexTokenizer = RegexTokenizer(inputCol="Spaltenname", outputCol="words", pattern="\\W")`
 
-tok hat das Format eines neuen Dataframes mit den Spalten "Spaltenname" und "Woerter".
-`tok.show()` zeigt das DataFrame an
+`regtok = regexTokenizer.transform(dataframe)`
+
+regtok hat das Format eines neuen Dataframes mit den Spalten "Spaltenname" und "words".
+`regtok.show()` zeigt das DataFrame an
 
 ## Stop Words entfernen
 Die zu verwendenen Funktionen importieren:
-
 `from pyspark.ml.feature import StopWordsRemover`
 
-Der StopWordsRemover kann auf DataFrames mit einer Spalte aus einzelnen Wörtern angewendet werden:
+Man gibt die Spalte an, aus der die Stop Words entfernt werden sollen:
 
-`remover=StopWordsRemover(inputCol="Name_der_Spalte_mit_den_einzelnen_Worten", outputCol="gewünschter_Name_der_Outputspalte")`
+`remover = StopWordsRemover(inputCol="words", outputCol = "gewünschter_Outputname", z.B. "filtered")`
 
-`df2=remover.transform(Name_des_DataFrames`)
+`rem = remover.transform(regtok)`
