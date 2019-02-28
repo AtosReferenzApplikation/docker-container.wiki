@@ -42,6 +42,7 @@ Je nach use case könnten andere Wörter unrelevant sein. (Bsp.: Film in Filmrev
 
 ## Term Frequency und Inverse Document Frequency
 TF = Wie oft ist ein Wort in einem Dokument vorhanden?
+
 Wir verwenden für TF den CountVectorizer aus Spark und nicht HashingTF, da Spark den Wörtern Zahlen zuordnet. Bei HashingTF kann man sich keine Zuordnung von Wort zu Zahl anzeigen lassen. Das CountVectorizer-Model hat die Funktion .vocabulary. Diese gibt eine Liste des Vocabularys in der Reihenfolge aus, in der die Zahlen den Wörtern zugeordnet sind. (D.h. Wort 8 entspricht vocabulary[8])
 
 `cv = CountVectorizer(inputCol="Name_der_Spalte", outputCol="Name_der_Spalte", vocabSize=50, minDF=2)`
