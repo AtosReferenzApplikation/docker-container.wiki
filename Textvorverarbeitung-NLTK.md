@@ -2,8 +2,6 @@ Die anschließende Dokumentation bezieht sich auf Spark 2.3.2 und Python 3.6.7
 
 ## Tokenizing
 ### Dataframe erstellen
-Tokenizing ist eine Überarbeitung eines Dataframes, bei der ein String in Wörter gesplittet wird und alles klein geschrieben wird.
-
 Dies funktioniert durch Eingeben eines Texts oder durch Einfügen einer Datei:
 
 1. `dataframe = spark.createDataFrame([("Beispieltext",)], ["Spaltenname"])`
@@ -21,6 +19,7 @@ Wichtig: Dabei wird ein DF mit einer Spalte erstellt, die den Namen _value_ hat,
 Durch `df2 = dataframe.selectExpr("value as Spaltenname")` wird er von _value_ zu _Spaltenname_ geändert.
 
 ### RegexTokenizer
+Tokenizing ist eine Überarbeitung eines Dataframes, bei der ein String in Wörter gesplittet wird und alles klein geschrieben wird.
 Der RegexTokenizer berücksichtigt im Gegensatz zum normalen Tokenizer auch Satzzeichen.
 `from pyspark.ml.feature import Tokenizer, RegexTokenizer`
 
