@@ -29,7 +29,7 @@
 1. Go to folder "Angular" (open new console)
 2. npm install 
 3. npm install file-system
-4. npm install parapharse
+4. npm install papaparse
 (If you get feedback to perform "npm audit fix", then do it)
 5. ng e2e
 
