@@ -5,7 +5,7 @@ Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0
 
 **Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
 
-**Tipp:** Nach der Einrichtung der Umgebungsvariablen speichern und cmd.exe schließen und neustarten, damit der Update auch gemacht wird
+**Tipp:** Nach der Einrichtung der Umgebungsvariablen Abspeicherung durchführen, cmd.exe schließen und neustarten, damit die Updates der Umgebungsvariablen auch gemacht werden.
 
 # Use cases
 [Quelle](https://www.qubole.com/blog/apache-spark-use-cases/)
