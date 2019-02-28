@@ -22,5 +22,50 @@ Eine Reihe von Textdateien kann man so einlesen:
 
 `df=spark.read.text(r"Dateipfad")`
 
-Df ist die Variable, in der der DataFrame abgespeichert wird. Der Dateipfad muss als _raw string_
+Df ist die Variable, in der der DataFrame abgespeichert wird. Der Dateipfad muss als _raw string_ eingelesen werden.
+
+## Vorverarbeitung:
+Für die Vorverarbeitung werden zwei separate Dokus geführt. In einer wird Python's [nltk](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-NLTK) und in der anderen [SparkNLP](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-mit-SparkNLP) genutzt.
+### Tokenizen
+Tokenizen bezeichnet das Aufspalten des strings in Satzform zu einem Array aus string, bei dem die einzelnen strings die Wörter sind. Satz- und Sonderzeichen werden entfernt.
+
+### Lemmatizen:
+Zum Lemmatizen gehört u.a. das Umwandeln von Verben in der Vergangenheit in die Gegenwart und bei Nomen von Plural zu Singular.
+
+### Stemmen:
+Beim Stemmen wird jedes Wort auf seinen Wortstamm gebracht. (Bsp.: study (Studie), study (studieren), student (Schüler) --> studi)
+
+### StopWords entfernen:
+StopWords sind Wörter, die für die Auswertung eines Datensatzes unwichtig sind. (Bsp.: und, aber, an, in, etc.)
+
+Je nach use case könnten andere Wörter unrelevant sein. (Bsp.: Film in Filmreviews) Es könnte sein, dass man seine eigene Liste an StopWords für seinen use case definieren muss.
+
+## Term Frequency und Inverse Document Frequency
+TF = Wie oft ist ein Wort in einem Dokument vorhanden?
+Wir verwenden für TF den CountVectorizer aus Spark und nicht HashingTF, da Spark den Wörtern Zahlen zuordnet. Bei HashingTF kann man sich keine Zuordnung von Wort zu Zahl anzeigen lassen. Das CountVectorizer-Model hat die Funktion .vocabulary. Diese gibt eine Liste des Vocabularys in der Reihenfolge aus, in der die Zahlen den Wörtern zugeordnet sind. (D.h. Wort 8 entspricht vocabulary[8])
+
+`cv = CountVectorizer(inputCol="Name_der_Spalte", outputCol="Name_der_Spalte", vocabSize=50, minDF=2)`
+
+_vocabSize ist die Anzahl der Wörter, die höchstens ins Vocabulary aufgenommen werden, minDF ist die Anzahl der Dokumente in denen ein Wort mindestens vorkommen muss. Man kann auch z.B. 0,2 angeben, dann muss es in mindestens 20% der Dokumente enthalten sein._
+
+_Das Ergebnis des CountVectorizers ist ein Vektor._
+
+`model = cv.fit(df)`
+
+`vocablist=model.vocabulary`
+
+`df2 = model.transform(df)`
+
+IDF = Wörter, die in vielen Dokumenten vorkommen haben eine geringere Bedeutung, als solche, die nur in wenigen Dokumenten vorkommen.
+
+IFIDF = TF * IDF, verbindet beides.
+
+_Da das IDF-Model auf die TF-Vektoren angewendet wird, wendet man TFIDF an._
+
+`idf = IDF(inputCol="Name_der_Spalte", outputCol="Name_der_Spalte")`
+
+`idfModel = idf.fit(df2)`
+
+`df3 = idfModel.transform(df2)`
+
 
