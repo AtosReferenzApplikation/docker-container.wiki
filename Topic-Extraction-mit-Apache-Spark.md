@@ -1,5 +1,5 @@
 # Was ist Topic Extraction?
-Topic Extraction bezeichnet das Herausfinden des Themas eines Dokuments. Oft werden Machine Learning Algorithmen verwendet. Topic Extraction wird im ML Berecih Topic Modeling genannt.
+Topic Extraction bezeichnet das Herausfinden des Themas eines Dokuments. Oft werden Machine Learning Algorithmen verwendet. Topic Extraction wird im ML Bereich Topic Modeling genannt.
 
 # Was für Schritte müssen unternommen werden, damit man die Topic Extraction durchführen kann?
 ### Übersicht:
