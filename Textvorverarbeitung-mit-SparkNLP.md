@@ -97,6 +97,11 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 	
 `data6=stemmer.transform(data5)`
 
+## Normalizer Nr. 2:
+_Nach dem selben Muster wie oben._
+
+_Da der Stemmer manche Token leert, müssen diese leeren Klammern entfernt werden. Dafür kann der Normalizer genutzt werden._
+
 ## Finisher zum auslesen der Daten aus SparkNLP:
 _Der Finisher wandelt eine Spalte vom Typ Token in eine SparkML-DataFrame-Spalte um. `.setOutputAsArray(True)` sorgt dafür, dass die einzelnen Wörter in einem Array gespeichert werden._
 
@@ -117,3 +122,13 @@ _`.setOutputAsArray(True)` ist für die weitere Nutzung der Daten wichtig._
 `remover = StopWordsRemover(inputCol="finished_stem", outputCol="filtered")`
 
 `data8=remover.transform(data7)`
+
+## Custom Stopwordsremover:
+
+_Da man den StopWordsRemover von SparkML nur nach den Vorverarbeitungsschritten von SparkNLP durchführen kann, erkennt der StopWordsRemover die gestemmten Tokens nicht mehr als StopWords (Bsp.: "his" wurde zu "hi"). Diese können einfach in einer Liste dem StopWordsRemover übergeben werden, um diese zu entfernen._
+
+`stoplist=["br", "movi", "film", "thi", "hi"]`
+
+`remov=StopWordsRemover(inputCol="filtered", outputCol="filtered2", stopWords=stoplist)`
+
+`data10=remov.transform(data9)`
