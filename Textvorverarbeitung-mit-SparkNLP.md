@@ -57,6 +57,8 @@ _Der Tokenizer wandelt eine Spalte vom Typ Document in eine Spalte vom Typ Token
 
 _Der DocumentAssembler und der Tokenizer von SparkNLP müssen eingesetzt werden, da SparkNLP mit speziellen Formaten arbeitet. Der normale Tokenizer aus SparkML kann nicht zu diesem Zweck eingesetzt werden._
 
+_Das Pattern, dass in `.addInfixPattern` verwendet wird, ist noch nicht optimal. Es sorgt dafür, dass Wörter, die nur durch ein Satzzeichen und kein Leerzeichen getrennt werden zu einem Wort vereint werden. (Bsp.: "list,but" wird zu "listbut" antelle zu "list" "but" und "list<br>" wird zu "listbr" anstelle von "list" "br".)_
+
 ## Normalizer zum entfernen von Satzzeichen, etc.:
 
 `normalizer = Normalizer() \`
