@@ -23,4 +23,4 @@
 ### Datenanalyse mit Apache Spark
 - [[Grundlagen zu Apache Spark | Apache Spark]]
 - [[Textvorverarbeitung NLTK | Textvorverarbeitung NLTK]]
-- [[Textvorverarbeitung mit SparkNLP | Textvorverarbeitung mit SparkNLP]]
+- [[Textvorverarbeitung SparkNLP | Textvorverarbeitung mit SparkNLP]]
