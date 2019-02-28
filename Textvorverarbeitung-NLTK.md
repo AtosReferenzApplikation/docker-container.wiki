@@ -40,3 +40,23 @@ Man gibt die Spalte an, aus der die Stop Words entfernt werden sollen:
 `remover = StopWordsRemover(inputCol="words", outputCol = "gewünschter_Outputname", z.B. "filtered")`
 
 `rem = remover.transform(regtok)`
+
+Tipp: Man kann eine Liste mit Wörtern erstellen und diese Liste beim StopWordsRemover mit dem Parameter `stopWords = listenname` angeben, um individuell Wörter zu entfernen.
+
+## Lemmatizer
+`from nltk.stem import WordNetLemmatizer`
+
+`lemmatizer = WordNetLemmatizer()`
+
+`lemmatizer.lemmatize("cats")` gibt das Wort `cat` aus.
+
+Ich habe hier eine Liste aus meinen Wörtern erstellt und mit Hilfe einer _for-Schleife_ jedes Wort nacheinander gelemmatized. Danach habe ich dieses Wort einer neuen Liste hinzugefügt.
+
+Tipp: Für bessere Ergebnisse kann man den Lemmatizer zwei mal durchführen, einmal mit `lemmatize("word", "v")` und einmal ohne `"v"`, so werden sowohl Verben als auch Nomen erkannt.
+[Hier](https://stackoverflow.com/questions/25534214/nltk-wordnet-lemmatizer-shouldnt-it-lemmatize-all-inflections-of-a-word) die Erklärung dazu.
+
+## Stemmer
+`from nltk.stem import SnowballStemmer`
+
+`sno = SnowballStemmer("english")`
+Auch hier habe ich die Funktion in eine _for-Schleife_ gepackt um jedes Wort nacheinander zu stemmen und einer neuen Liste hinzuzufügen.
