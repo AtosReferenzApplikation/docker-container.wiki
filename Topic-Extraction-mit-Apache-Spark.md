@@ -50,6 +50,8 @@ _vocabSize ist die Anzahl der Wörter, die höchstens ins Vocabulary aufgenommen
 
 _Das Ergebnis des CountVectorizers ist ein Vektor._
 
+`from pyspark.ml.feature import CountVectorizer`
+
 `model = cv.fit(df)`
 
 `vocablist=model.vocabulary`
@@ -61,6 +63,8 @@ IDF = Wörter, die in vielen Dokumenten vorkommen haben eine geringere Bedeutung
 IFIDF = TF * IDF, verbindet beides.
 
 _Da das IDF-Model auf die TF-Vektoren angewendet wird, wendet man TFIDF an._
+
+`from pyspark.ml.feature import IDF`
 
 `idf = IDF(inputCol="Name_der_Spalte", outputCol="Name_der_Spalte")`
 
