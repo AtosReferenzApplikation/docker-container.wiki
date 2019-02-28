@@ -13,6 +13,7 @@ Tipp: Das Downloaden dauert wenige Sekunden und am Ende erscheint das Logo von S
 
 # Einlesen der Daten, die vorverarbeitet werden sollen:
 `data=spark.read.text(r"Dateipfad_zu_Textdateien")`
+
 Tipp: Spark kann Exceptions auswerfen, die nicht relevant sind (Überprüfung, ob es geklappt hat, anhand folgender Funktion: data.show())
 
 # SparkNLP
