@@ -16,7 +16,7 @@ Topic Extraction bezeichnet das Herausfinden des Themas eines Dokuments. Oft wer
 
 ---
 ## Daten als DataFrame einlesen:
-Apache Spark arbeitet nur mit sogenannten DataFrames. Man kann sie sich wie Tabellen vorstellen. Eine Zeile entspricht dabei einem Dokument. Spark hat ebenfalls die Formate RDD und Dataset. RDDs sind langsamen in der Verarbeitung als DataFrames, sind aber _type safe_. Aktuell wird die Unterstützung für RDDs für neuere Spark Versionen entfernt. Datasets sind der neuste Datentyp in Spark. Sie sollen die Geschwindigkeit von DataFrames mit der _typesafety_ von RDDs verbinden. Datasets werden nicht in pyspark unterstützt.
+Apache Spark arbeitet nur mit sogenannten DataFrames. Man kann sie sich wie Tabellen vorstellen. Eine Zeile entspricht dabei einem Dokument. Spark hat ebenfalls die Formate RDD und Dataset. RDDs sind langsamer in der Verarbeitung als DataFrames, sind aber _type safe_. Aktuell wird die Unterstützung für RDDs für neuere Spark Versionen entfernt. Datasets sind der neuste Datentyp in Spark. Sie sollen die Geschwindigkeit von DataFrames mit der _typesafety_ von RDDs verbinden. Datasets werden aktuell nicht in pyspark unterstützt.
 
 Eine Reihe von Textdateien kann man so einlesen:
 
@@ -27,7 +27,7 @@ Df ist die Variable, in der der DataFrame abgespeichert wird. Der Dateipfad muss
 ## Vorverarbeitung:
 Für die Vorverarbeitung werden zwei separate Dokus geführt. In einer wird Python's [nltk](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-NLTK) und in der anderen [SparkNLP](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-mit-SparkNLP) genutzt.
 ### Tokenizen
-Tokenizen bezeichnet das Aufspalten des strings in Satzform zu einem Array aus string, bei dem die einzelnen strings die Wörter sind. Satz- und Sonderzeichen werden entfernt.
+Tokenizen bezeichnet das Aufspalten des strings in Satzform zu einem Array aus strings, bei dem die einzelnen strings die Wörter sind. Satz- und Sonderzeichen werden entfernt.
 
 ### Lemmatizen:
 Zum Lemmatizen gehört u.a. das Umwandeln von Verben in der Vergangenheit in die Gegenwart und bei Nomen von Plural zu Singular.
@@ -45,19 +45,19 @@ TF = Wie oft ist ein Wort in einem Dokument vorhanden?
 
 Wir verwenden für TF den CountVectorizer aus Spark und nicht HashingTF, da Spark den Wörtern Zahlen zuordnet. Bei HashingTF kann man sich keine Zuordnung von Wort zu Zahl anzeigen lassen. Das CountVectorizer-Model hat die Funktion .vocabulary. Diese gibt eine Liste des Vocabularys in der Reihenfolge aus, in der die Zahlen den Wörtern zugeordnet sind. (D.h. Wort 8 entspricht vocabulary[8])
 
+`from pyspark.ml.feature import CountVectorizer`
+
 `cv = CountVectorizer(inputCol="Name_der_Spalte", outputCol="Name_der_Spalte", vocabSize=50, minDF=2)`
 
 _vocabSize ist die Anzahl der Wörter, die höchstens ins Vocabulary aufgenommen werden, minDF ist die Anzahl der Dokumente in denen ein Wort mindestens vorkommen muss. Man kann auch z.B. 0,2 angeben, dann muss es in mindestens 20% der Dokumente enthalten sein._
-
-_Das Ergebnis des CountVectorizers ist ein Vektor._
-
-`from pyspark.ml.feature import CountVectorizer`
 
 `model = cv.fit(df)`
 
 `vocablist=model.vocabulary`
 
 `df2 = model.transform(df)`
+
+_Das Ergebnis des CountVectorizers ist ein Sparse Vektor._
 
 IDF = Wörter, die in vielen Dokumenten vorkommen haben eine geringere Bedeutung, als solche, die nur in wenigen Dokumenten vorkommen.
 
@@ -99,6 +99,8 @@ _k=Anzahl der Themen, maxIter=Anzahl der Wörter im Topic:_
 `print("The upper bound on perplexity: " + str(lp))`
 
 _Die Zahl hinter describeTopics ist die Anzahl der Wörter, die angezeigt werden soll, maximal maxIter von oben:_
+
+_**Man beachte, dass die Wörter hier als die Ihnen zugeordnete Zahl dargestellt werden und somit vor jeglichen Interpretationsversuchen eine Zuordnung stattfinden muss.**_
 
 `topics = LDAmodel.describeTopics(5)`
 
