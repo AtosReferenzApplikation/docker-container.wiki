@@ -90,3 +90,6 @@ Spark besteht aus vier Hauptlibraries:
 - Spark SQL hat Zugriff auf die Datenquellen Hive, Avro, Parquet, ORC, JSON und JDBC.
 - Spark Streaming kann Daten von HDFS, Flume, Kafka, Twitter und ZeroMQ lesen. Es lassen sich auch eigene Datenquellen definieren.
 - MLlib hat Zugriff auf Daten in  HDFS, Apache Cassandra, Apache HBase und Apache Hive.
+
+# CheatSheet
+[Hier](https://www.qubole.com/resources/pyspark-cheatsheet/) findet man ein CheatSheet mit den wichtigsten Spark Befehlen.
