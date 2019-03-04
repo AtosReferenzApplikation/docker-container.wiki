@@ -13,6 +13,7 @@ Topic Extraction bezeichnet das Herausfinden des Themas eines Dokuments. Oft wer
 4. Clustering
 * 4.1. K-means
 * 4.2. Latent Dirichlet Allocation (LDA)
+* 4.3. Gaussian Mixture Model (GMM)
 
 ---
 ## Daten als DataFrame einlesen:
@@ -113,4 +114,12 @@ _**Man beachte, dass die Wörter hier als die Ihnen zugeordnete Zahl dargestellt
 
 `data13 = LDAmodel.transform(data12)`
 
+### Gaussian Mixture Model (GMM)
+A Gaussian Mixture Model represents a composite distribution whereby points are drawn from one of k Gaussian sub-distributions, each with its own probability. The spark.ml implementation uses the expectation-maximization algorithm to induce the maximum-likelihood model given a set of samples.
+Es handelt sich dabei um die Wahrscheinlichkeitsverteilung der Mischung von Zufallsgrößen aus mehreren verschiedenen Grundgesamtheiten.
+
+`gmm = GaussianMixture().setK(2).setSeed(538009335)
+`model = gmm.fit(data12)
+`print("Gaussians shown as a DataFrame: ")
+`model.gaussiansDF.show(truncate=False)
 
