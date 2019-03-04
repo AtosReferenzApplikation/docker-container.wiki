@@ -84,6 +84,9 @@ _Der Normalizer muss zuerst trainiert werden:_
 `data4=norm.transform(data3)`
 
 ## Lemmatizer:
+
+_Die lexikographische Reduktion der Flexionsformen eines Wortes auf eine Grundform._
+
 `lemmatizer = Lemmatizer() \`
 
 `.setInputCols(["normalized"]) \`
@@ -99,8 +102,13 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 `data5=lem.transform(data4)`
 
 ## Stemmer:
+_Stemming usually refers to a crude heuristic process that chops off the ends of words in the hope of achieving this goal correctly most of the time, and often includes the removal of derivational affixes._
 
 _Lemmatisierung ist eng mit Stemming verwandt. Der Unterschied besteht darin, dass ein Stemmer mit einem einzigen Wort ohne Kenntnis des Kontexts arbeitet und daher nicht zwischen Wörtern unterscheiden kann, die je nach Wortart unterschiedliche Bedeutungen haben. Stemmer sind jedoch in der Regel einfacher zu implementieren und schneller zu laufen, und die reduzierte Genauigkeit spielt für einige Anwendungen keine Rolle._
+
+_Lemmatization usually refers to doing things properly with the use of a vocabulary and morphological analysis of words, normally aiming to remove inflectional endings only and to return the base or dictionary form of a word, which is known as the lemma._
+
+_Example: If confronted with the token saw, stemming might return just s, whereas lemmatization would attempt to return either see or saw depending on whether the use of the token was as a verb or a noun._
 
 `stemmer = Stemmer() \`
 
