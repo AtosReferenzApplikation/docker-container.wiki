@@ -119,9 +119,12 @@ A Gaussian Mixture Model represents a composite distribution whereby points are 
 Es handelt sich dabei um die Wahrscheinlichkeitsverteilung der Mischung von Zufallsgrößen aus mehreren verschiedenen Grundgesamtheiten.
 
 Importiere:
+
 `from pyspark.ml.clustering import GaussianMixture`
 
 `from pyspark.sql import SparkSession`
+
+
 
 
 `gmm = GaussianMixture().setK(2).setSeed(538009335)`
