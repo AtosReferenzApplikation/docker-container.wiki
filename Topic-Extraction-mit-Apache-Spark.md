@@ -118,8 +118,17 @@ _**Man beachte, dass die Wörter hier als die Ihnen zugeordnete Zahl dargestellt
 A Gaussian Mixture Model represents a composite distribution whereby points are drawn from one of k Gaussian sub-distributions, each with its own probability. The spark.ml implementation uses the expectation-maximization algorithm to induce the maximum-likelihood model given a set of samples.
 Es handelt sich dabei um die Wahrscheinlichkeitsverteilung der Mischung von Zufallsgrößen aus mehreren verschiedenen Grundgesamtheiten.
 
-`gmm = GaussianMixture().setK(2).setSeed(538009335)
-`model = gmm.fit(data12)
-`print("Gaussians shown as a DataFrame: ")
-`model.gaussiansDF.show(truncate=False)
+Importiere:
+`from pyspark.ml.clustering import GaussianMixture`
+
+`from pyspark.sql import SparkSession`
+
+
+`gmm = GaussianMixture().setK(2).setSeed(538009335)`
+
+`model = gmm.fit(data12)`
+
+`print("Gaussians shown as a DataFrame: ")`
+
+`model.gaussiansDF.show(truncate=False)`
 
