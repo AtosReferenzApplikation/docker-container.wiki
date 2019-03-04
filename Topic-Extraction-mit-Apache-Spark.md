@@ -80,6 +80,9 @@ Um Vorhersagen zu den Dokumenten treffen zu können, muss man sie clustern. Daf�
 Doku folgt
 
 ### Latent Dirichlet Allocation (LDA)
+
+Latent Dirichlet allocation (LDA) ist ein generatives Wahrscheinlichkeitsmodell für „Dokumente“.
+In den meisten Fällen werden Textdokumente verarbeitet, in denen Wörter gruppiert werden, wobei die Wortreihenfolge keine Rolle spielt.
 LDA nimmt TFIDF-Vektoren entgegen. Aus diesen generiert der Algorithmus eine Anzahl an Topics. Diese Topics bestehen aus einer Anzahl an Wörtern und ihren zugehörigen Gewichtungen innerhalb des Topics.
 
 Wendet man das Model auf die Daten an bekommt man einen Vektor mit der Übereinstimmung des Dokumentes mit jedem der Topics als Ergebnis.
