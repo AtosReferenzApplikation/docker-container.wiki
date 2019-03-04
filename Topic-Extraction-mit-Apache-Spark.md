@@ -81,7 +81,7 @@ Doku folgt
 
 ### Latent Dirichlet Allocation (LDA)
 
-Latent Dirichlet allocation (LDA) ist ein generatives Wahrscheinlichkeitsmodell für „Dokumente“.
+[Latent Dirichlet allocation (LDA)](https://spark.apache.org/docs/2.2.0/ml-clustering.html#latent-dirichlet-allocation-lda)  ist ein generatives Wahrscheinlichkeitsmodell für „Dokumente“.
 In den meisten Fällen werden Textdokumente verarbeitet, in denen Wörter gruppiert werden, wobei die Wortreihenfolge keine Rolle spielt.
 LDA nimmt TFIDF-Vektoren entgegen. Aus diesen generiert der Algorithmus eine Anzahl an Topics. Diese Topics bestehen aus einer Anzahl an Wörtern und ihren zugehörigen Gewichtungen innerhalb des Topics.
 
