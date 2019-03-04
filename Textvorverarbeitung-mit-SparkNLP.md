@@ -22,6 +22,7 @@ Tipp: Spark kann Exceptions auswerfen, die nicht relevant sind (Überprüfung, o
 `from sparknlp.annotator import *`
 
 ## DocumentAssembler: Daten in SparkNLP einlesen
+
 _Der DocumentAssembler wandelt eine DataFrame-Spalte vom Typ string in eine SparkNLP-Spalte von Typ Document um. Es wird eine neue Spalte erstellt._
 
 `from sparknlp.annotator import *`
@@ -63,11 +64,12 @@ _Der Tokenizer funktioniert nur, wenn er eine Spalte vom Typ Document bekommt._
 _Der DocumentAssembler und der Tokenizer von SparkNLP müssen eingesetzt werden, da SparkNLP mit speziellen Formaten arbeitet. Der normale Tokenizer aus SparkML kann nicht zu diesem Zweck eingesetzt werden._
 
 _Das Pattern, dass in `.addInfixPattern` verwendet wird, ist noch nicht optimal. Es sorgt dafür, dass Wörter, die nur durch ein Satzzeichen und kein Leerzeichen getrennt werden zu einem Wort vereint werden. (Bsp.: "list,but" wird zu "listbut" antelle zu "list" "but" und "list""(br)" wird zu "listbr" anstelle von "list" "br".)_
-_Beispiel für das Resultat:_
 
 
 
 ## Normalizer zum entfernen von Satzzeichen, etc.:
+
+_Removes all dirty characters from text following a regex pattern and transforms words based on a provided dictionary._
 
 `normalizer = Normalizer() \`
 
@@ -97,6 +99,9 @@ _[Hier](https://github.com/michmech/lemmatization-lists) können verschiedenspra
 `data5=lem.transform(data4)`
 
 ## Stemmer:
+
+_Lemmatisierung ist eng mit Stemming verwandt. Der Unterschied besteht darin, dass ein Stemmer mit einem einzigen Wort ohne Kenntnis des Kontexts arbeitet und daher nicht zwischen Wörtern unterscheiden kann, die je nach Wortart unterschiedliche Bedeutungen haben. Stemmer sind jedoch in der Regel einfacher zu implementieren und schneller zu laufen, und die reduzierte Genauigkeit spielt für einige Anwendungen keine Rolle._
+
 `stemmer = Stemmer() \`
 
 `.setInputCols(["lemma"]) \`
