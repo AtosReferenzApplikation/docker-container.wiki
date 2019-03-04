@@ -126,6 +126,8 @@ _Da der Stemmer manche Token leert, müssen diese leeren Klammern entfernt werde
 ## Finisher zum auslesen der Daten aus SparkNLP:
 _Der Finisher wandelt eine Spalte vom Typ Token in eine SparkML-DataFrame-Spalte um. `.setOutputAsArray(True)` sorgt dafür, dass die einzelnen Wörter in einem Array gespeichert werden._
 
+_Nach dieser Funktion kann der anfängliche Dataframe mit dem neuen verglichen werden._
+
 `finisher = Finisher() \`
 
 `.setInputCols(["stem"]) \`
@@ -137,7 +139,13 @@ _Der Finisher wandelt eine Spalte vom Typ Token in eine SparkML-DataFrame-Spalte
 `data7=finisher.transform(data6)`
 
 _`.setOutputAsArray(True)` ist für die weitere Nutzung der Daten wichtig._
+
 ## StopWordsRemover aus Spark:
+
+_Stopp-Words sind Wörter, die bei einer Volltextindexierung nicht beachtet werden, da sie sehr häufig auftreten und gewöhnlich keine Relevanz für die Erfassung des Dokumentinhalts besitzen._
+
+_Beispiel: And, or ..._
+
 `from pyspark.ml.feature import StopWordsRemover`
 
 `remover = StopWordsRemover(inputCol="finished_stem", outputCol="filtered")`
