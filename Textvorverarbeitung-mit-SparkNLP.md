@@ -2,7 +2,7 @@ Diese Dokumentation bezieht sich auf die Vorverarbeitung eines Datensatzes mit S
 
 SparkNLP 1.8.2 funktioniert nur für Spark 2.4.0.
 
-[Hier](https://nlp.johnsnowlabs.com/components.html) ist die Dokumentation von SparkNLP.
+[Hier](https://nlp.johnsnowlabs.com/components.html) ist die Dokumentation von SparkNLP, wobei auch die einzelnen Funktionen, die im Folgenden verwendet werden, detaillierter beschrieben werden.
 
 # Pyspark starten
 Um SparkNLP hinzuzufügen muss pyspark so gestarted werden:
@@ -48,6 +48,7 @@ _In der Dokumentation für den DocumentAssembler steht zwar, dass als Input sowo
 
 ## Tokenizer
 _Der Tokenizer wandelt eine Spalte vom Typ Document in eine Spalte vom Typ Token um. Eine SparkNLP-Token_Spalte ist nicht das selbe wie eine Spalte mit dem Output des SparkML Tokenizers. Es wird eine neue Spalte erstellt._
+_Der Tokenizer funktioniert nur, wenn er eine Spalte vom Typ Document bekommt._
 
 `tokenizer = Tokenizer() \`
 
@@ -62,6 +63,9 @@ _Der Tokenizer wandelt eine Spalte vom Typ Document in eine Spalte vom Typ Token
 _Der DocumentAssembler und der Tokenizer von SparkNLP müssen eingesetzt werden, da SparkNLP mit speziellen Formaten arbeitet. Der normale Tokenizer aus SparkML kann nicht zu diesem Zweck eingesetzt werden._
 
 _Das Pattern, dass in `.addInfixPattern` verwendet wird, ist noch nicht optimal. Es sorgt dafür, dass Wörter, die nur durch ein Satzzeichen und kein Leerzeichen getrennt werden zu einem Wort vereint werden. (Bsp.: "list,but" wird zu "listbut" antelle zu "list" "but" und "list<br>" wird zu "listbr" anstelle von "list" "br".)_
+_Beispiel für das Resultat:_
+
+
 
 ## Normalizer zum entfernen von Satzzeichen, etc.:
 
