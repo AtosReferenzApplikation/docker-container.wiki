@@ -58,6 +58,7 @@ Die WordCloud nimmt nur Dictionaries entgegen. Versucht man einen Array aus Toke
 ### Bilden der x-Werte:
 `x=numpy.arange(len(y0))`
 
+### Balken zeichnen lassen, passiert nur im Hintergrund:
 _zorder=2 bedeutet, dass das grid nicht über die Balken geht_
 
 `w = 0.15`
