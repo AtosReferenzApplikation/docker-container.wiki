@@ -117,7 +117,10 @@ _**Man beachte, dass die Wörter hier als die Ihnen zugeordnete Zahl dargestellt
 ### Gaussian Mixture Model (GMM)
 [A Gaussian Mixture Model](https://www.geeksforgeeks.org/gaussian-mixture-model/) represents a composite distribution whereby points are drawn from one of k Gaussian sub-distributions, each with its own probability. The spark.ml implementation uses the expectation-maximization algorithm to induce the maximum-likelihood model given a set of samples.
 
+The Apache Spark implementation for that algorithm utilizes an expectation maximization algorithm.
+
 Es handelt sich dabei um die Wahrscheinlichkeitsverteilung der Mischung von Zufallsgrößen aus mehreren verschiedenen Grundgesamtheiten.
+
 
 _setK(2): Anzahl der Cluster wird selber festgelegt_:
 
