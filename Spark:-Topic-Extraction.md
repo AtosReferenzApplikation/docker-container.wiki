@@ -79,16 +79,14 @@ _Da das IDF-Model auf die TF-Vektoren angewendet wird, wendet man TFIDF an._
 Um Vorhersagen zu den Dokumenten treffen zu können, muss man sie clustern. Dafür haben wir verschiedene Algorithmen verwendet:
 
 ### K-Means
-[Hier]() wird K-Means beschrieben.
-
-[Hier]() die Güte-Messung.
+[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Clustering:-K-Means) wird K-Means beschrieben.
 
 [Hier]() die dazu gehörige Visualisierung.
 
 ### Latent Dirichlet Allocation (LDA)
-[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/LDA) wird die LDA beschrieben.
+[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Clustering:-LDA) wird die LDA beschrieben.
 
-[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Visualisierungen-f%C3%BCr-Spark) die dazu gehörige Visualisierung.
+[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Visualisierungen) die dazu gehörige Visualisierung.
 
 ### Gaussian Mixture Model (GMM)
 [A Gaussian Mixture Model](https://www.geeksforgeeks.org/gaussian-mixture-model/) represents a composite distribution whereby points are drawn from one of k Gaussian sub-distributions, each with its own probability. The spark.ml implementation uses the expectation-maximization algorithm to induce the maximum-likelihood model given a set of samples.
