@@ -110,7 +110,8 @@ Erstellen von Diagrammen über die Verteilung der Dokumente in Cluster
 `import matplotlib.pyplot as plt`
 
 ### 
-`x = pd.Series( _Dictionary mit Cluster als Key und Anzahl der Dokumente als Value_ )`
+`x = pd.Series(Dictionary)`
+_Dictionary_ mit _Cluster_ als _Key_ und _Anzahl der Dokumente_ als _Value_
 
 `y = pd.Series.sort_values(x)`
 
@@ -123,7 +124,7 @@ _figsize entspricht der Größe_
 
 ### Kreisdiagramm erstellen
 `z.plot(y=0, kind = 'pie', ax = axes[0])`
-`axes[0].set_aspect("equal")` _Dieser Schritt ist für einen Kreis notwendig, sonst Ellipse
+`axes[0].set_aspect("equal")` _Dieser Schritt ist für einen Kreis notwendig, sonst Ellipse_
 
 ### Balkendiagramm erstellen
 `z.plot(kind = 'bar', ax = axes[1])`
@@ -131,4 +132,5 @@ _figsize entspricht der Größe_
 ### Platzieren der Legende
 `axes[0].legend(loc=1, bbox_to_anchor= (0,1.1), fontsize=8)`
 _Parameter von bboxtoanchor verändern um Legende zu verschieben_
+
 `plt.show()` _Zum Anzeigen der Diagramme_
