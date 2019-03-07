@@ -81,7 +81,7 @@ Um Vorhersagen zu den Dokumenten treffen zu können, muss man sie clustern. Daf�
 ### K-Means
 [Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Clustering:-K-Means) wird K-Means beschrieben.
 
-[Hier]() die dazu gehörige Visualisierung.
+[Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Visualisierungen) die dazu gehörige Visualisierung.
 
 ### Latent Dirichlet Allocation (LDA)
 [Hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Clustering:-LDA) wird die LDA beschrieben.
