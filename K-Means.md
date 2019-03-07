@@ -1,0 +1,3 @@
+Es werden Dokumente in Form von Vektoren mit _n_ Dimensionen benötigt. K-Means erstellt _k_ Cluster mit _k_ zufälligen Mittelpunkten (Centroiden) und ordnet jedes Dokument dem nähsten zu. Anschließend werden die Centroide so ausgerichtet, dass sie den Mittelpunkt der dazugehörigen Dokumente darstellen. Anschließend wird es wiederholt, sprich die Dokumente werden dem nähsten Centroid zugeordnet und diese werden neu ausgerichtet. Der Vorgang endet nach einer bestimmten Anzahl an Iterationen oder sobald kein Dokument mehr Cluster wechselt.
+
+Weitere Doku folgt.
