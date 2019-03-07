@@ -26,3 +26,4 @@
 - [[Textvorverarbeitung SparkNLP | Textvorverarbeitung mit SparkNLP]]
 - [[Topic Extraction mit Spark | Topic Extraction mit Apache Spark]]
 - [[Visualisierungen für Spark | Visualisierungen für Spark]]
+- [[Sentimentanalyse in Spark | Sentimentanalyse in Spark]]
