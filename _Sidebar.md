@@ -21,9 +21,9 @@
 
 ***
 ### Datenanalyse mit Apache Spark
-- [[Grundlagen zu Apache Spark | Apache Spark]]
+- [[Grundlagen zu Apache Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Einf%C3%BChrung]]
 - [[Textvorverarbeitung NLTK | Textvorverarbeitung NLTK]]
 - [[Textvorverarbeitung SparkNLP | Textvorverarbeitung mit SparkNLP]]
-- [[Topic Extraction mit Spark | Topic Extraction mit Apache Spark]]
-- [[Visualisierungen für Spark | Visualisierungen für Spark]]
+- [[Topic Extraction mit Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Topic-Extraction]]
+- [[Visualisierungen für Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Visualisierungen]]
 - [[Sentimentanalyse in Spark | Sentimentanalyse in Spark]]
