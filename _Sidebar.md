@@ -26,4 +26,4 @@
 - [[Textvorverarbeitung SparkNLP | Textvorverarbeitung mit SparkNLP]]
 - [[Topic Extraction mit Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Topic-Extraction]]
 - [[Visualisierungen für Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Visualisierungen]]
-- [[Sentimentanalyse in Spark | Sentimentanalyse in Spark]]
+- [[Sentimentanalyse in Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Sentimentanalyse]]
