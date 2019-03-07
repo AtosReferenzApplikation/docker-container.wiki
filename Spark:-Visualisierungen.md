@@ -1,17 +1,18 @@
 # Visualisierungen
 ## WordCloud
-Am Beispiel von einer WordCloud für ein LDA Topic.
-
 Die WordCloud nimmt nur Dictionaries entgegen. Versucht man einen Array aus Token zu übergeben, werden nur die ersten Wörter eines Dokumentes für die WordCloud gewählt.
 
 `from wordcloud import WordCloud`
 
 `import matplotlib.pyplot as plt`
 
-### TermIndices=Zahlen der Wörter, termWeights=Gewichtung innerhalt des Topics:
-`term=topics.select("termIndices").take(topics.count())`
+**TermIndices = Zahlen der Wörter (TF)**
 
-`weight=topics.select("termWeights").take(topics.count())`
+**TermWeights = Gewichtung innerhalb des Topics (IDF)**
+
+`term = topics.select("termIndices").take(topics.count())`
+
+`weight = topics.select("termWeights").take(topics.count())`
 
 ### Erstellung eines Dictionaries Wort:Gewichtung für 1 Topic
 `topicdict={vocablist[i]:weight[0][0][i] for i in range(len(term[0][0]))}`
@@ -99,3 +100,35 @@ _zorder=2 bedeutet, dass das grid nicht über die Balken geht_
 `plt.grid(axis='y')`
 
 `plt.show()`
+
+
+## K-Means
+Erstellen von Diagrammen über die Verteilung der Dokumente in Cluster
+
+### Import:
+`import pandas as pd`
+`import matplotlib.pyplot as plt`
+
+### 
+`x = pd.Series( _Dictionary mit Cluster als Key und Anzahl der Dokumente als Value_ )`
+
+`y = pd.Series.sort_values(x)`
+
+`z = pd.DataFrame(y)`
+
+### Figur erstellen
+`fig, axes = plt.subplots(nrows=a, ncols=2, figsize=(20,9))`
+_nrows entspricht der Anzahl der Diagramme untereinander, ncols nebeneinander; Hier: zwei nebeneinander in einer Zeile_;
+_figsize entspricht der Größe_
+
+### Kreisdiagramm erstellen
+`z.plot(y=0, kind = 'pie', ax = axes[0])`
+`axes[0].set_aspect("equal")` _Dieser Schritt ist für einen Kreis notwendig, sonst Ellipse
+
+### Balkendiagramm erstellen
+`z.plot(kind = 'bar', ax = axes[1])`
+
+### Platzieren der Legende
+`axes[0].legend(loc=1, bbox_to_anchor= (0,1.1), fontsize=8)`
+_Parameter von bboxtoanchor verändern um Legende zu verschieben_
+`plt.show()` _Zum Anzeigen der Diagramme_
