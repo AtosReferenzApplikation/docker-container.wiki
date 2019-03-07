@@ -60,7 +60,7 @@ Tipp: Für bessere Ergebnisse kann man den Lemmatizer zwei mal durchführen, ein
 `sno = SnowballStemmer("english")`
 Auch hier habe ich die Funktion in eine _for-Schleife_ gepackt um jedes Wort nacheinander zu stemmen und einer neuen Liste hinzuzufügen.
 
-Tipp: Ich habe mehrere Stemmer ausprobiert und habe mich für den SnowballStemmer entschieden, da dieser für mehrere Sprachen eingesetzt werden kann und auf meinen Trainingsdaten die besten Ergebnisse gelieferet hat. Alternativen sind die Stemmer Porter, Hunspell oder Lancaster.
+Tipp: Ich habe mehrere Stemmer ausprobiert und habe mich für den SnowballStemmer entschieden, da dieser für mehrere Sprachen eingesetzt werden kann und auf meinen Trainingsdaten die besten Ergebnisse geliefert hat. Alternativen sind die Stemmer Porter, Hunspell oder Lancaster.
 * Porter ist der Vorgänger des SnowballStemmers (welcher auch Porter2 genannt wird) und veraltet
 * Lancaster ist sehr grob und schneidet viele Endungen pauschal ab
 * Hunspell basiert auf einem Dictionary und hat den Vorteil, dass man zusätzliche Dictionaries runterladen und bearbeiten kann. Nachteil ist, dass er durch hohe Laufzeit nicht performant ist.
