@@ -40,7 +40,7 @@ Man gibt die Spalte an, aus der die Stop Words entfernt werden sollen:
 
 `rem = remover.transform(regtok)`
 
-Tipp: Man kann eine Liste mit Wörtern erstellen und diese Liste beim StopWordsRemover mit dem Parameter `stopWords = listenname` angeben, um individuell Wörter zu entfernen.
+Tipp: Man kann eine Liste mit Wörtern erstellen und diese Liste beim StopWordsRemover mit dem Parameter `stopWords = listenname` angeben, um individuell Wörter zu entfernen. Dabei wird allerdings die Standard-Liste ersetzt, sprich wenn man die Liste erstellt, um Wörter zusätzlich zu entfernen und nicht **nur** diese, sollte man den StopWordsRemover zwei mal benutzen, einmal mit Standard-Liste und einmal mit eigener.
 
 ## Lemmatizer
 `from nltk.stem import WordNetLemmatizer`
@@ -59,3 +59,8 @@ Tipp: Für bessere Ergebnisse kann man den Lemmatizer zwei mal durchführen, ein
 
 `sno = SnowballStemmer("english")`
 Auch hier habe ich die Funktion in eine _for-Schleife_ gepackt um jedes Wort nacheinander zu stemmen und einer neuen Liste hinzuzufügen.
+
+Tipp: Ich habe mehrere Stemmer ausprobiert und habe mich für den SnowballStemmer entschieden, da dieser für mehrere Sprachen eingesetzt werden kann und auf meinen Trainingsdaten die besten Ergebnisse gelieferet hat. Alternativen sind die Stemmer Porter, Hunspell oder Lancaster.
+* Porter ist der Vorgänger des SnowballStemmers (welcher auch Porter2 genannt wird) und veraltet
+* Lancaster ist sehr grob und schneidet viele Endungen pauschal ab
+* Hunspell basiert auf einem Dictionary und hat den Vorteil, dass man zusätzliche Dictionaries runterladen und bearbeiten kann. Nachteil ist, dass er durch hohe Laufzeit nicht performant ist.
