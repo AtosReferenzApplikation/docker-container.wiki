@@ -32,3 +32,7 @@ Als Alternative zur Sentimentanalyse mit Machine Learning, kann man einen einfac
 Wenn man die zu bewertenden Dokumente in Listen aus Tokens umgewandelt und diese in verschachtelte Listen übertragen hat, geht man die Listen und Tokens durch. Sollte ein Token in den Sentiment-Listen vorkommen lässt man den Zähler um die Gewichtung hochzählen. Ist der Zähler positiv, ist das Dokument positiv, ist er negativ ist es negativ.
 
 [Hier](https://github.com/AtosReferenzApplikation/feedback-data-analyzer/tree/lea/SentimentAnalysis) lassen sich komplette Code Beispiele finden.
+
+Unter _Opinion Lexicon_ findet man [hier](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html#lexicon) eine Liste der positiven und negativen Wörter im Englischen.
+
+Als deutsche Beispieldaten verwende ich [diese](https://github.com/uds-lsv/GermEval-2018-Data).
