@@ -18,9 +18,11 @@
 5. docker-compose up (It will run without end)
 
 ### Aggregates the output of each container for Kafka, nginx, Spring etc.
-1. Gradle build (open new console)
-2. docker-compose up
-
+1. Go to folder "SpringClass" (open new console)
+2. Gradle build --no-build-cache --rerun-tasks
+3. Go back to main folder (cd ..)
+4. docker-compose up
+ 
 ### Start Webdriver-Manager
 1. Go to folder "Angular" (open new console)
 2. webdriver-manager start (It will run without end)
