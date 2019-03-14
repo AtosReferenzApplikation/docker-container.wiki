@@ -27,3 +27,4 @@
 - [[Topic Extraction mit Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Topic-Extraction]]
 - [[Visualisierungen für Spark | https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark:-Visualisierungen]]
 - [[Spark: Sentimentanalyse mit Dictionaries | Spark: Sentimentanalyse mit Dictionaries]]
+- [[Spark: Sentimentanalyse mit Logistic Regression | Spark: Sentimentanalyse mit Logistic Regression]]
