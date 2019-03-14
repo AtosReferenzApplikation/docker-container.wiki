@@ -12,6 +12,8 @@ value | label
 doc1 | label1
 doc2 | label2 
 
+Die Label müssen dabei Zahlen sein, da der Logistic Regression Algorithmus nur mit Zahlen arbeitet.
+
 Ein Beispiel, wie man dies fertigstellt findet man [hier](https://github.com/AtosReferenzApplikation/feedback-data-analyzer/blob/lea/SentimentAnalysis/SentimentAnalysisML.py) von _**Txt Dateien einlesen**_ bis _**aus vereinter Liste DataFrame erstellen**_.
 
 ---
