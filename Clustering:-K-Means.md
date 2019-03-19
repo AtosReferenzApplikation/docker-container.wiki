@@ -17,7 +17,8 @@ _Weitere Parameter möglich, [hier](https://spark.apache.org/docs/2.3.2/api/pyth
 
 `centers` ist ein Array mit den Koordinaten der einzelnen Centroide
 
-## Silhouette
+## Gütemessung
+### Silhouette
 Die Silhouette berechnet, wie ähnlich ein Objekt dem eigenen Cluster ist, verglichen mit den anderen Clustern. Gemessen an metrischen Distanzen, wie euklidischer oder Manhatten-Distanz.
 
 `evaluator = ClusteringEvaluator()`
