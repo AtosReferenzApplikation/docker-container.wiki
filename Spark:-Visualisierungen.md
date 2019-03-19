@@ -105,13 +105,17 @@ _zorder=2 bedeutet, dass das grid nicht über die Balken geht_
 ## K-Means
 Erstellen von Diagrammen über die Verteilung der Dokumente in Cluster
 
+Hierfür benötigt man ein Dictionary, das als `Key` die jeweiligen Cluster hat und als `Value` die Anzahl der Dokumente, die diesem Cluster zugeordnet werden.
+
+_Das Dictionary wird am besten erstellt, indem man von seinem DataFrame die Spalte **"predictions"** auswählt,_
+_mit Hilfe von `df.take(df.count())` und for-Schleifen/Dictionary Comprehensions durchläuft und das Dictionary füllt_
+
 ### Import:
 `import pandas as pd`
 `import matplotlib.pyplot as plt`
 
 ### 
 `x = pd.Series(Dictionary)`
-_Dictionary_ mit _Cluster_ als _Key_ und _Anzahl der Dokumente_ als _Value_
 
 `y = pd.Series.sort_values(x)`
 
