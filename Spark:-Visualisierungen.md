@@ -2,6 +2,8 @@
 ## WordCloud
 Die WordCloud nimmt nur Dictionaries entgegen. Versucht man einen Array aus Token zu übergeben, werden nur die ersten Wörter eines Dokumentes für die WordCloud gewählt.
 
+Hierfür wird das Package `wordcloud` benötigt
+
 `from wordcloud import WordCloud`
 
 `import matplotlib.pyplot as plt`
