@@ -23,6 +23,7 @@ Durch `df2 = dataframe.selectExpr("value as Spaltenname")` wird er von _value_ z
 ### RegexTokenizer
 Tokenizing ist eine Überarbeitung eines Dataframes, bei der ein String in Wörter gesplittet wird und alles klein geschrieben wird.
 Der RegexTokenizer berücksichtigt im Gegensatz zum normalen Tokenizer auch Satzzeichen.
+
 `from pyspark.ml.feature import Tokenizer, RegexTokenizer`
 
 `regexTokenizer = RegexTokenizer(inputCol="Spaltenname", outputCol="words", pattern="\\W")`
