@@ -1,5 +1,7 @@
 Die anschließende Dokumentation bezieht sich auf Spark 2.3.2 und Python 3.6.7
 
+Benötigt wird das Package `nltk`.
+
 ## Tokenizing
 ### Dataframe erstellen
 Dies funktioniert durch Eingeben eines Texts oder durch Einfügen einer Datei:
