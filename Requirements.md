@@ -1,5 +1,5 @@
 # Voraussetzung
-- Docker Toolbox (für Windows < Windows 10 Professional Anleitungen auf [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) folgen)
+- Docker Toolbox (für Windows < Windows 10 Professional Anleitungen auf [Docker Toolbox](https://docs.docker.com/toolbox/overview/) folgen)
  oder Docker installiert
   - Docker bzw. Virtualbox erfordert VT-x Funktionen, welche im BIOS aktiviert werden müssen. Zum aktivieren das BIOS 
     aufrufen, danach "Security" -> "Virtualization" -> "Virtualization Technology"  
