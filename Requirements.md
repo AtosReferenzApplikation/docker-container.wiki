@@ -5,6 +5,11 @@
     aufrufen, danach "Security" -> "Virtualization" -> "Virtualization Technology"  
   - Optional kann es sein, dass noch docker-compose installiert werden muss, in der Toolbock ist es allerdings vorhanden
 - Oracle VM VirtualBox auf neuestem Stand updaten (Oracle VM Virtualbox öffnen und direkt updaten)
+- Virtual Machine mehr RAM zuweisen:
+  - Virtual Machine stoppen ``docker-machine stop``
+  - Oracle VM VirtualBox öffnen
+  - Default-Machine auswählen und -> ändern
+  - System -> Hauptplatine -> Hauptspeicher erhöhen (2048MB)
 - Node.js und npm installiert: [Link](https://nodejs.org/en/download/)
 - Java-JDK installieren und den Pfad in der Umgebungsvariable JAVA_HOME hinterlegen
   - Kontrolle, ob das Einrichten erfolgreich war (Beispielhaft):
