@@ -16,4 +16,7 @@
 - Gradle installiert [Link](https://gradle.org/install/)
   - Den Pfad zu Gradle ebenfalls in der PATH Umgebungsvariable hinterlegen
 - Git installieren [Link](https://git-scm.com/downloads)
-  - Dieses Repository auf dem lokalen Rechner clonen
+  - [Dieses](https://github.com/AtosReferenzApplikation/docker-container) Repository auf den lokalen Rechner clonen mittels
+  ````
+    git clone https://github.com/AtosReferenzApplikation/docker-container.git
+  ````
