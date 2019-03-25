@@ -37,6 +37,7 @@ Desweiteren ist zu beachten, dass man ein IDFModel lädt und nicht IDF. IDFModel
 
 # SparkML Pipelines
 MLPipelines kombinieren mehrere SparkML Transformer und Estimators zu einem Workflow. Man trainiert sie wie einen Estimator mit .fit() zu einem Transformer und kann sie abspeichern und laden _**(Problem dabei das selbe wie oben beschrieben)**_ . Sie sind vor allem sinnvoll, wenn man die selben trainierten Transformer in der selben Reihenfolge auf unterschiedliche Daten anwenden möchte.
+
 `from pyspark.ml import Pipeline`
 
 `data=spark.createDataFrame(mergedlist,["value","label"])`
