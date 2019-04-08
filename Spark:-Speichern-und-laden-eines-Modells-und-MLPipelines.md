@@ -23,7 +23,8 @@ Modelle werden mit dem `.load(_path_)`-Befehl geladen. _path_ ist dabei der selb
 
 Desweiteren ist zu beachten, dass man ein IDFModel lädt und nicht IDF. IDFModel muss dem import-Befehl hinzugefügt werden.
 
-**_Zum jetzigen Zeitpunkt ist es mir noch nicht gelungen ein Model erfolgreich zu laden. Ich erhalte immer die Fehlermeldung:_**
+**Reine Spark Modelle und Pipelines lassen sich so laden.**
+**_Zum jetzigen Zeitpunkt ist es mir noch nicht gelungen ein SparkNLP-Model erfolgreich zu laden. Ich erhalte immer die Fehlermeldung:_**
 
     `xModel = xModel.load(r"Pfad")`
 
