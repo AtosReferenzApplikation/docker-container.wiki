@@ -15,29 +15,17 @@ Sollte ein Ordner auf dem angegebenen Pfand nicht existieren, wird dieser erstel
 _`.write().overwrite()`_ ist wichtig, da man ansonsten eine Fehlermeldung erhält, sollte der letzte Ordner bereits vorhanden sein. Bei einem erneuten ausführen wird das alte Model überschrieben.
 
 # Laden eines Modells
-**_Diese Doku ist unvollständig!_**
 
 `idfModel=IDFModel.load(r"Pfad")`
 
-Modelle werden mit dem `.load(_path_)`-Befehl geladen. _path_ ist dabei der selbe Pfad, den man beim speichern angegeben hat. Er muss als _raw string_ angegeben werden. 
+Modelle werden mit dem `.load(_path_)`-Befehl geladen. _path_ ist dabei der selbe Pfad, den man beim speichern angegeben hat. Er muss als _raw string_ angegeben werden. Um ein SparkNLP-Model zu laden muss der relative Dateipfad angegeben werden. Gibt man den kompletten Dateipfad an, erhält man eine Fehlermeldung.
 
 Desweiteren ist zu beachten, dass man ein IDFModel lädt und nicht IDF. IDFModel muss dem import-Befehl hinzugefügt werden.
 
-**Reine Spark Modelle und Pipelines lassen sich so laden.**
-**_Zum jetzigen Zeitpunkt ist es mir noch nicht gelungen ein SparkNLP-Model erfolgreich zu laden. Ich erhalte immer die Fehlermeldung:_**
-
-    `xModel = xModel.load(r"Pfad")`
-
-    `...`
-
-    `py4j.protocol.Py4JJavaError: An error occured while calling o56.load. : `
-
-    `java.io.IOExeption: No FileSystem for scheme: C`
-
-    `...`
-
 # SparkML Pipelines
-MLPipelines kombinieren mehrere SparkML Transformer und Estimators zu einem Workflow. Man trainiert sie wie einen Estimator mit .fit() zu einem Transformer und kann sie abspeichern und laden _**(Problem dabei das selbe wie oben beschrieben)**_ . Sie sind vor allem sinnvoll, wenn man die selben trainierten Transformer in der selben Reihenfolge auf unterschiedliche Daten anwenden möchte.
+MLPipelines kombinieren mehrere SparkML Transformer und Estimators zu einem Workflow. Man trainiert sie wie einen Estimator mit .fit() zu einem Transformer und kann sie abspeichern und laden. Sie sind vor allem sinnvoll, wenn man die selben trainierten Transformer in der selben Reihenfolge auf unterschiedliche Daten anwenden möchte.
+
+Für SparkNLP-Pipeline gilt das selbe wie für SparkNLP-Modelle.
 
 `from pyspark.ml import Pipeline`
 
