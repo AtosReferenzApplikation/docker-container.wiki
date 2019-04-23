@@ -19,21 +19,20 @@
 
 ### Aggregates the output of each container for Kafka, nginx, Spring etc.
 1. Go to folder "SpringClass" (open new console)
-2. Gradle build --no-build-cache --rerun-tasks
+2. Gradle build (later you can use "Gradle build --no-build-cache --rerun-tasks" to save cache)
 3. Go back to main folder (cd ..)
 4. docker-compose up
  
 ### Start Webdriver-Manager
 1. Go to folder "Angular" (open new console)
-2. webdriver-manager start (It will run without end)
+2. npm install -g webdriver-manager
+3. webdriver-manager start (It will run without end)
 
 ### Perform test:
 1. Go to folder "Angular" (open new console)
 2. npm install 
-3. npm install file-system
-4. npm install papaparse
 (If you get feedback to perform "npm audit fix", then do it)
-5. ng e2e
+3. ng e2e
 
 
 ## TRAVIS CI:
