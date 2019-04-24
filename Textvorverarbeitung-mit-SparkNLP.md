@@ -64,7 +64,7 @@ _Das Pattern, dass in `.addInfixPattern` verwendet wird, ist noch nicht optimal.
 
 
 
-## Normalizer zum entfernen von Satzzeichen, etc.:
+## Normalizer zum Entfernen von Satzzeichen, etc.:
 
 _Removes all dirty characters from text following a regex pattern and transforms words based on a provided dictionary._
 
