@@ -17,9 +17,6 @@ Tipp: Das Downloaden dauert wenige Sekunden und am Ende erscheint das Logo von S
 Tipp: Spark kann Exceptions auswerfen, die nicht relevant sind (Überprüfung, ob es geklappt hat, anhand folgender Funktion: data.show())
 
 # SparkNLP
-`from sparknlp.base import *`
-
-`from sparknlp.annotator import *`
 
 ## DocumentAssembler: Daten in SparkNLP einlesen
 
