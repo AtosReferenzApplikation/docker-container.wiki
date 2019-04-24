@@ -1,7 +1,7 @@
 # Installation
 Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0faDrzE) Tutorial folgen.
 
-**Wichtig:** Spark 2.4.0 funktioniert nicht auf Windows!! Bitte Spark 2.3.2 installieren.
+**Wichtig:** Spark 2.4.0 funktioniert nicht auf Windows!! Bitte Spark 2.3.2 installieren. (Stand: Januar 2019)
 
 **Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
 
