@@ -17,9 +17,15 @@ Die Label müssen dabei Zahlen sein, da der Logistic Regression Algorithmus nur 
 Ein Beispiel, wie man dies fertigstellt findet man [hier](https://github.com/AtosReferenzApplikation/feedback-data-analyzer/blob/lea/SentimentAnalysis/SentimentAnalysisML.py) von _**Txt Dateien einlesen**_ bis _**aus vereinter Liste DataFrame erstellen**_.
 
 ---
-Die Dokumente werden kann der bekannten Vorverarbeitung (**Tokenizen --> Lemmatizen --> StopWordsRemover --> CountVectorizer --> IDF**) unterzogen.
+Ob man die Daten der bekannten Vorverarbeitung durchzieht ist zu prüfen. Wir haben teilweise genauere Ergebnisse erhalten, wenn wird nur **Tokenizer** --> **n-Grams** --> **CountVectorizer** --> **IDF** --> **LogisticRegression** angewendet haben.
 
-Man muss die Wörter nicht Stemmen, kann man aber. Will man Stemmen, dann tut man dies vor dem StopWordsRemover.
+---
+### n-Grams
+`from pyspark.ml.feature import NGram`
+
+`ngram = NGram(n=2, inputCol="tokens", outputCol="ngrams")`
+
+`ngramDataFrame = ngram.transform(data)`
 
 ---
 Danach beginnt man ein Logistic Regression Model zu trainieren und es auf die Daten anzuwenden:
