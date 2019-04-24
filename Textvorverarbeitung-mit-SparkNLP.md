@@ -1,6 +1,6 @@
 Diese Dokumentation bezieht sich auf die Vorverarbeitung eines Datensatzes mit SparkNLP 1.7.3 für Apache Spark 2.3.2 mit Python 3.6.7.
 
-SparkNLP 1.8.2 funktioniert nur für Spark 2.4.0.
+SparkNLP 1.8.2 und höher funktionieren nur für Spark 2.4.0.
 
 [Hier](https://nlp.johnsnowlabs.com/components.html) ist die Dokumentation von SparkNLP, wobei auch die einzelnen Funktionen, die im Folgenden verwendet werden, detaillierter beschrieben werden.
 
