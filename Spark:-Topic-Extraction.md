@@ -10,7 +10,7 @@ Topic Extraction bezeichnet das Herausfinden des Themas eines Dokuments. Oft wer
 * 2.3. Stemmen
 * 2.4. StopWords entfernen
 3. Term Frequency (TF) und Inverse Document Frequency (IDF)
-4. Clustering
+4. Clustering (wahlweise)
 * 4.1. K-means
 * 4.2. Latent Dirichlet Allocation (LDA)
 * 4.3. Gaussian Mixture Model (GMM)
