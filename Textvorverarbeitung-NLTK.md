@@ -57,6 +57,8 @@ Ich habe hier eine Liste aus meinen Wörtern erstellt und mit Hilfe einer _for-S
 Tipp: Für bessere Ergebnisse kann man den Lemmatizer zwei mal durchführen, einmal mit `lemmatize("word", "v")` und einmal ohne `"v"`, so werden sowohl Verben als auch Nomen erkannt.
 [Hier](https://stackoverflow.com/questions/25534214/nltk-wordnet-lemmatizer-shouldnt-it-lemmatize-all-inflections-of-a-word) die Erklärung dazu.
 
+Wichtig: Der WordNetLemmatizer funktioniert nur für englische Wörter, für deutsche Daten muss ein anderer benutzt werden.
+
 ## Stemmer
 `from nltk.stem import SnowballStemmer`
 
