@@ -1,9 +1,9 @@
 [Dieser](https://towardsdatascience.com/sentiment-analysis-with-pyspark-bc8e83f80c35) Towards DataScience Artikel ist eine gute Ressource.
 
 ---
-Ein Ansatz für die Sentimentanalyse ist, ein Model anzutrainieren, dass selbstständig entscheiden kann, ob ganze Dokumente positiv oder negativ sind. Dieser Ansatz funktioniert auch ohne neuronales Netz. 
+Ein Ansatz für die Sentimentanalyse ist, ein Model anzutrainieren, dass selbstständig entscheiden kann, ob ganze Dokumente positiv oder negativ sind. Dieser Ansatz funktioniert auch ohne neuronales Netz und ist eine Art **supervised Learning**. Voraussetzung sind annotierte Daten, auf deren Basis ein Modell erstellt wird, das den Zusammenhang zwischen der Lage im Koordinatensystem und dem Label (= wie das Dokument annotiert ist) herstellt. Wenn ein neuer Datensatz eingelesen wird, wird der Vektor mit den anderen Vektoren verglichen und dann das wahrscheinlichste Label ermittelt.
 
-Um diesen Ansatz umsetzten zu können braucht man bereits vorannotierte Daten. Diese liest man in Spark ein. Der daraus resultierende DataFrame sollte so aussehen:
+Die annotierten Daten liest man in Spark ein. Der daraus resultierende DataFrame sollte so aussehen:
 
 value | label
 --- | ---
