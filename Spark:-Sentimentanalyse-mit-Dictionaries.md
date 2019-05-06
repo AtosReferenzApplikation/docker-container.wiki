@@ -1,5 +1,5 @@
 # Überblick
-Bei dieser Variante der Sentimentanalyse wird ein Dictionary auf Basis einer Liste erstellt. Dieses Dictionary enthält als `value` das jeweilige Wort und als `key` den zugeordneten Wert. Dieser Wert ist zwischen `-1` und `1`, das könnte zum Beispiel so aussehen:
+Bei dieser Variante der Sentimentanalyse wird ein Dictionary auf Basis einer Liste mit negativen und positiven Wörtern erstellt. Dieses Dictionary enthält als `value` das jeweilige Wort und als `key` den zugeordneten Wert. Dieser Wert ist zwischen `-1` und `1` und gibt Auskunft darüber, ob das Wort positiv oder negativ asoziiert wird. Das könnte zum Beispiel so aussehen:
 
 `{"gut": 0.5, "super": 0.8, "schlecht": -0.5}`.
 
