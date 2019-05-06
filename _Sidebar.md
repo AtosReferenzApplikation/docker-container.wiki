@@ -29,4 +29,4 @@
 - [[Sentimentanalyse | Spark: Sentimentanalyse]]
 - [[Eigenständig laufbare Programme | Spark: Eigenständig laufbare Programme]]
 - [[Modelle speichern/laden und MLPipelines | Spark: Speichern und laden eines Modells und MLPipelines]]
-- [[DataFrames speichern und laden | DataFrames speichern und laden]]
+- [[DataFrames speichern und laden | Spark: Speichern und Laden von DataFrames]]
