@@ -25,6 +25,8 @@ Eine Reihe von Textdateien kann man so einlesen:
 
 df ist die Variable, in der der DataFrame abgespeichert wird. Der Dateipfad muss als _raw string_ eingelesen werden.
 
+Unter [Tokenizing](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-NLTK) andere Möglichkeiten zum Erstellen eines Dataframes.
+
 ## Vorverarbeitung:
 Für die Vorverarbeitung werden zwei separate Dokus geführt. In einer wird Python's [nltk](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-NLTK) und in der anderen [SparkNLP](https://github.com/AtosReferenzApplikation/docker-container/wiki/Textvorverarbeitung-mit-SparkNLP) genutzt.
 
