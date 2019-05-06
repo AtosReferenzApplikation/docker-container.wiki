@@ -18,6 +18,6 @@ Diese Variante wird [hier](https://github.com/AtosReferenzApplikation/docker-con
 ## Logistic Regression
 Diese Variante wird [hier](https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark%3A-Sentimentanalyse-mit-Logistic-Regression) erklärt
 
-## Fazit
+# Fazit
 Die Dictionaries beziehen sich jeweils auf eine externe Liste, welche aus dem Internet runtergeladen werden kann. Da es jedoch je nach Anwendungsfall auf spezifisches Vokabular ankommt und bei den Listen viele syntaktische und semantische Fehler auftreten können, ist die Logistic Regression zu bevorzugen. Des Weiteren ist die Sentiment Analyse mit Modellen schneller und trainierbar.
 
