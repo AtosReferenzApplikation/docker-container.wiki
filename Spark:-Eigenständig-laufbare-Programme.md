@@ -17,7 +17,7 @@ Man kann die Datei ausführen, indem man in der Command Line in Sparks bin-Ordne
 
 `spark-submit C:\Dateipfad\zu\Programm\datei.py`
 
-müssen vorher packages hinzugefügt werden, kann man dies so tun:
+Müssen vorher Packages hinzugefügt werden (wie bei Spark NLP), kann man dies so tun:
 
 `spark-submit --packages hierPackageEinfügen C:\Dateipfad\zu\Programm\datei.py`
 
