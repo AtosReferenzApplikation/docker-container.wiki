@@ -1,9 +1,7 @@
-Aufbauend auf [diesem](https://github.com/AtosReferenzApplikation/docker-container/wiki/Spark%3A-Sentimentanalyse-mit-Dictionaries) Wiki-Eintrag.
-
 [Dieser](https://towardsdatascience.com/sentiment-analysis-with-pyspark-bc8e83f80c35) Towards DataScience Artikel ist eine gute Ressource.
 
 ---
-Ein weiterer Ansatz für die Sentimentanalyse ist, ein Model anzutrainieren, dass selbstständig entscheiden kann, ob ganze Dokumente positiv oder negativ sind. Dieser Ansatz funktioniert auch ohne neuronales Netz. 
+Ein Ansatz für die Sentimentanalyse ist, ein Model anzutrainieren, dass selbstständig entscheiden kann, ob ganze Dokumente positiv oder negativ sind. Dieser Ansatz funktioniert auch ohne neuronales Netz. 
 
 Um diesen Ansatz umsetzten zu können braucht man bereits vorannotierte Daten. Diese liest man in Spark ein. Der daraus resultierende DataFrame sollte so aussehen:
 
@@ -12,25 +10,28 @@ value | label
 doc1 | label1
 doc2 | label2 
 
-Die Label müssen dabei Zahlen sein, da der Logistic Regression Algorithmus nur mit Zahlen arbeitet.
+Die Label müssen dabei Zahlen sein, da der Logistic Regression Algorithmus nur mit Zahlen arbeitet. Als Beispiel 0 für ngativ und 1 für positiv.
 
 Ein Beispiel, wie man dies fertigstellt findet man [hier](https://github.com/AtosReferenzApplikation/feedback-data-analyzer/blob/lea/SentimentAnalysis/SentimentAnalysisML.py) von _**Txt Dateien einlesen**_ bis _**aus vereinter Liste DataFrame erstellen**_.
 
 ---
-Ob man die Daten der bekannten Vorverarbeitung durchzieht ist zu prüfen. Wir haben teilweise genauere Ergebnisse erhalten, wenn wird nur **Tokenizer** --> **n-Grams** --> **CountVectorizer** --> **IDF** --> **LogisticRegression** angewendet haben.
+Ob man die Daten der bekannten Vorverarbeitung durchzieht ist zu prüfen. Wir haben teilweise genauere Ergebnisse erhalten, wenn wird nur **Tokenizer** --> **CountVectorizer** --> **IDF** --> **LogisticRegression** angewendet haben. Je nach Datensatz und Code sind auch **Lemmatizer** oder **n-Grams** sinnvoll.
 
 ---
 ### n-Grams
+N-Grams sind Aneinanderreihungen von _n_ aufeinander folgenden Tokens. [Hier](https://blog.xrds.acm.org/2017/10/introduction-n-grams-need/) eine kurze Erklärung.
+
 `from pyspark.ml.feature import NGram`
 
 `ngram = NGram(n=2, inputCol="tokens", outputCol="ngrams")`
+_In diesem Fall ein  Bigram (2-Gram), da n=2_
 
 `ngramDataFrame = ngram.transform(data)`
 
 ---
 Danach beginnt man ein Logistic Regression Model zu trainieren und es auf die Daten anzuwenden:
 
-_Es gibt noch weitere anpassbare Parameter zur LogisticRegression, mit denen ich mich bis jetzt nicht weiter beschäftigt habe._
+_Es gibt noch weitere Parameter zur Anpassung der LogisticRegression, die in der Spark-Doku nachschlagbar sind._
 
 `lr=LogisticRegression(maxIter=100)`
 
