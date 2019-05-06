@@ -18,9 +18,9 @@ _`.write().overwrite()`_ ist wichtig, da man ansonsten eine Fehlermeldung erhäl
 
 `idfModel=IDFModel.load(r"Pfad")`
 
-Modelle werden mit dem `.load(_path_)`-Befehl geladen. _path_ ist dabei der selbe Pfad, den man beim speichern angegeben hat. Er muss als _raw string_ angegeben werden. Um ein SparkNLP-Model zu laden muss der relative Dateipfad angegeben werden. Gibt man den kompletten Dateipfad an, erhält man eine Fehlermeldung.
+Modelle werden mit dem `.load(_path_)`-Befehl geladen. _path_ ist dabei der selbe Pfad, den man beim Speichern angegeben hat. Er muss als _raw string_ angegeben werden. Um ein SparkNLP-Model zu laden muss der relative Dateipfad angegeben werden. Gibt man den kompletten Dateipfad an, erhält man eine Fehlermeldung.
 
-Desweiteren ist zu beachten, dass man ein IDFModel lädt und nicht IDF. IDFModel muss dem import-Befehl hinzugefügt werden.
+Des Weiteren ist zu beachten, dass man ein IDFModel lädt und nicht IDF. `IDFModel` muss dem import-Befehl hinzugefügt werden.
 
 # SparkML Pipelines
 MLPipelines kombinieren mehrere SparkML Transformer und Estimators zu einem Workflow. Man trainiert sie wie einen Estimator mit .fit() zu einem Transformer und kann sie abspeichern und laden. Sie sind vor allem sinnvoll, wenn man die selben trainierten Transformer in der selben Reihenfolge auf unterschiedliche Daten anwenden möchte.
