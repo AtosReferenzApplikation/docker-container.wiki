@@ -15,7 +15,7 @@ Kommando                        | Beschreibung
 --------------------------------|--------------------------------------------------------------------------------------
 `npm start`                     | Startet einen development server auf `http://localhost:4200/`
 `ng build [--prod]`             | Baut die App für im `dist/` Ordner. Benutze die `--prod` flag für einen production build
-`ng test [--watch]`             | Führt unit tests via [Karma](https://karma-runner.github.io) aus.Benutze die `--watch` flag um einen Build <br/>auszuführen, wenn sich die Dateien ändern.
+`ng test [--watch]`             | Führt unit tests via [Karma](https://karma-runner.github.io) aus. Benutze die `--watch` flag um einen Build <br/>auszuführen, wenn sich die Dateien ändern.
 `ng e2e`                        | Führt e2e tests mithilfe von [Protractor](http://www.protractortest.org) durch
 `ng lint`                       | Lint code
 
