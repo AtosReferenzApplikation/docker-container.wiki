@@ -1,12 +1,14 @@
 # Installation
 Zur Installation von Apache Spark [diesem](https://www.youtube.com/watch?v=IQfG0faDrzE) Tutorial folgen.
 
-**Wichtig:** Spark 2.4.0 funktioniert nicht auf Windows!! Bitte Spark 2.3.2 oder 2.3.3 installieren. (Stand: Mai 2019)
+**Wichtig:** Spark 2.4.0 funktioniert nicht auf Windows! Bitte Spark 2.3.2 oder 2.3.3 installieren. (Stand: Mai 2019)
 Außerdem wird hierbei Python nicht mit installiert, das muss separat gemacht werden. Python 3.7 funktioniert nicht mit Spark, deshalb 3.6 installieren.
 
 **Tipp:** Sollte nach erfolgreicher Installation pyspark aufgrund des Fehlers "_Could not reserve enough space for object heap_" nicht gestartet werden können, dann einfach _exit()_ eingeben und noch mal probieren zu starten.
 
 **Tipp:** Nach der Einrichtung der Umgebungsvariablen Abspeicherung durchführen, cmd.exe schließen und neustarten, damit die Updates der Umgebungsvariablen auch gemacht werden.
+
+**Daten:** Unsere englischen Test- und Trainingsdaten findet man [hier](https://www.kaggle.com/iarunava/imdb-movie-reviews-dataset). Diese bestehen jeweils aus einer Zeile Filmrezension und eignen sich gut zum Ausprobieren und Testen.
 
 # Use cases
 [Quelle](https://www.qubole.com/blog/apache-spark-use-cases/)
