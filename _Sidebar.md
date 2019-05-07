@@ -11,7 +11,7 @@
 - [[Generelle Arbeitsweisen| Operation]]
 - [[Vorgehen bei Änderungen| Changes]]
 - [[Mögliche Schwierigkeiten| Possible Difficulties]]
-- [[Circuit Demo Applikation| Circuit Demo Application]]
+- [[Circuit Demo Applikation| https://github.com/AtosReferenzApplikation/docker-container/wiki/Circuit-Demo-Applikation]]
 
 ***
 ### Arbeiten mit der CI-Pipeline
