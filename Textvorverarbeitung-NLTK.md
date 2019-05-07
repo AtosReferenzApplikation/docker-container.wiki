@@ -1,6 +1,6 @@
 Die anschließende Dokumentation bezieht sich auf Spark 2.3.2 und Python 3.6.7
 
-Benötigt wird das Package `nltk`.
+Benötigt wird das Package `nltk`. Dazu cmd öffnen und `pip install nltk` eingeben. Wichtig: Das funktioniert nicht im Atos-Netz, hierzu ins Gast-WLAN gehen.
 
 ## Tokenizing
 ### Dataframe erstellen
