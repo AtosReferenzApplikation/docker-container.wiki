@@ -11,6 +11,7 @@
 - [[Generelle Arbeitsweisen| Operation]]
 - [[Vorgehen bei Änderungen| Changes]]
 - [[Mögliche Schwierigkeiten| Possible Difficulties]]
+- [[Circuit Demo Applikation| Circuit Demo Application]]
 
 ***
 ### Arbeiten mit der CI-Pipeline
