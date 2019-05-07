@@ -1,6 +1,4 @@
-# Circuit Demo Applikation
-
-Eines der tollen Features an Circuit ist die offene API, mit der die Circuit-Funktionalität in eigene Anwendungen integriert werden kann. Wir möchten dem potentiellen Kunden BA dieses Feature nicht nur versprechen, sondern gleich in echt zeigen. Dazu dazu gibt es dies Demo App, mit der mögliche BA-Szenarien gezeigt werden können.
+One of the great features of Circuit is the open API, with which the Circuit functionality can be integrated into own applications. We don't just want to promise the potential customer BA this feature, we want to show it in real. For this purpose, there is this demo app, with which possible BA scenarios can be shown.
 
 ## Development
 
