@@ -10,6 +10,7 @@ Um SparkNLP hinzuzufügen muss pyspark so gestarted werden:
 `pyspark --packages JohnSnowLabs:spark-nlp:1.7.3`
 
 Tipp: Das Downloaden dauert wenige Sekunden und am Ende erscheint das Logo von Spark, falls zuvor die Installation auch richtig gemacht wurde.
+Tipp: Bitte nicht in AtosGP Wlan ausführen, sondern im Gäste Wlan.
 
 # Einlesen der Daten, die vorverarbeitet werden sollen:
 `data=spark.read.text(r"Dateipfad_zu_Textdateien")`
